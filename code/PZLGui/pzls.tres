@@ -1,0 +1,107 @@
+[gd_resource type="Theme" format=3 uid="uid://d2si3sltp1ri2"]
+
+[ext_resource type="FontFile" uid="uid://bit0w8wcqjx8f" path="res://content/fonts/verdana.ttf" id="1_pigeb"]
+[ext_resource type="Texture2D" uid="uid://dsov8jr5wj2ag" path="res://content/Images/Model.png" id="2_1hs6h"]
+[ext_resource type="Texture2D" uid="uid://b63ijihcq28u6" path="res://content/Images/bev_out.png" id="2_y676i"]
+[ext_resource type="Texture2D" uid="uid://chmgw3mwfahq6" path="res://content/Images/bev_btn_in.png" id="3_1hs6h"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y676i"]
+texture = ExtResource("3_1hs6h")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+modulate_color = Color(0.46666667, 0.53333336, 0.6, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iisww"]
+texture = ExtResource("3_1hs6h")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_1hs6h"]
+size = Vector2(0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1hs6h"]
+bg_color = Color(0.46666667, 0.53333336, 0.6, 1)
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y676i"]
+content_margin_left = 0.0
+content_margin_right = 0.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pigeb"]
+bg_color = Color(1, 1, 1, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aawkr"]
+bg_color = Color(0.94509804, 0.9490196, 0.8509804, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_l8t4q"]
+texture = ExtResource("2_y676i")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4dffv"]
+content_margin_left = 21.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("3_1hs6h")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[resource]
+OptionButton/colors/font_color = Color(0, 0, 0, 1)
+OptionButton/colors/font_hover_color = Color(1, 1, 1, 1)
+OptionButton/colors/font_pressed_color = Color(1, 1, 1, 1)
+OptionButton/constants/arrow_margin = 2
+OptionButton/constants/h_separation = 0
+OptionButton/font_sizes/font_size = 13
+OptionButton/fonts/font = ExtResource("1_pigeb")
+OptionButton/icons/arrow = ExtResource("2_1hs6h")
+OptionButton/styles/hover = SubResource("StyleBoxTexture_y676i")
+OptionButton/styles/normal = SubResource("StyleBoxTexture_iisww")
+OptionButton/styles/pressed = SubResource("StyleBoxTexture_y676i")
+PopupMenu/colors/font_color = Color(0, 0, 0, 1)
+PopupMenu/colors/font_hover_color = Color(1, 1, 1, 1)
+PopupMenu/constants/h_separation = -16
+PopupMenu/constants/indent = 0
+PopupMenu/constants/v_separation = 2
+PopupMenu/font_sizes/font_size = 13
+PopupMenu/font_sizes/title_font_size = 13
+PopupMenu/fonts/font = ExtResource("1_pigeb")
+PopupMenu/icons/radio_checked = SubResource("PlaceholderTexture2D_1hs6h")
+PopupMenu/icons/radio_checked_disabled = SubResource("PlaceholderTexture2D_1hs6h")
+PopupMenu/icons/radio_unchecked = SubResource("PlaceholderTexture2D_1hs6h")
+PopupMenu/icons/radio_unchecked_disabled = SubResource("PlaceholderTexture2D_1hs6h")
+PopupMenu/styles/hover = SubResource("StyleBoxFlat_1hs6h")
+PopupMenu/styles/panel = SubResource("StyleBoxFlat_y676i")
+ScrollContainer/styles/panel = null
+TooltipLabel/colors/font_color = Color(0, 0, 0, 1)
+TooltipLabel/font_sizes/font_size = 13
+TooltipLabel/fonts/font = ExtResource("1_pigeb")
+TooltipLabel/styles/normal = SubResource("StyleBoxFlat_pigeb")
+TooltipPanel/constants/title_height = 17
+TooltipPanel/font_sizes/title_font_size = 13
+TooltipPanel/fonts/title_font = ExtResource("1_pigeb")
+TooltipPanel/styles/panel = SubResource("StyleBoxFlat_aawkr")
+VScrollBar/styles/grabber = SubResource("StyleBoxTexture_l8t4q")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxTexture_l8t4q")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxTexture_l8t4q")
+VScrollBar/styles/scroll = SubResource("StyleBoxTexture_4dffv")

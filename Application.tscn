@@ -1,0 +1,3240 @@
+[gd_scene format=4 uid="uid://c1m4yymhy7eer"]
+
+[ext_resource type="Script" uid="uid://7fv1wjrck2rk" path="res://code/PZLMisc/Application.gd" id="1_5soxs"]
+[ext_resource type="Texture2D" uid="uid://b63ijihcq28u6" path="res://content/Images/bev_out.png" id="2_5u8cx"]
+[ext_resource type="Theme" uid="uid://becjim18s80r7" path="res://code/PZLGui/pzls2.tres" id="3_jsnwm"]
+[ext_resource type="Texture2D" uid="uid://dqv4rt5lk7ust" path="res://content/imags/logo_rblx.png" id="3_ltm44"]
+[ext_resource type="Texture2D" uid="uid://dw61rrytwujr5" path="res://content/imags/logo_rblx_ovr.png" id="4_d7omm"]
+[ext_resource type="Texture2D" uid="uid://cnp0cowd53juc" path="res://content/imags/zoom.png" id="5_y1ftc"]
+[ext_resource type="Texture2D" uid="uid://dibtsf5p7ulfg" path="res://content/imags/zoom_ovr.png" id="6_eurom"]
+[ext_resource type="Texture2D" uid="uid://b4tkmqc5m5cob" path="res://content/Images/bev_in.png" id="7_6ev1u"]
+[ext_resource type="Script" uid="uid://bvo7nic7tsmdk" path="res://code/PZLClasses/Level.gd" id="8_1s0je"]
+[ext_resource type="Script" uid="uid://cvtddugcw7d8y" path="res://code/PZLClasses/Model.gd" id="9_qdrhl"]
+[ext_resource type="Script" uid="uid://cst07muqp0fit" path="res://code/PZLClasses/Part.gd" id="10_7v156"]
+[ext_resource type="Script" uid="uid://2gwes5ksd6k0" path="res://code/PZLClasses/Card.gd" id="11_aawkr"]
+[ext_resource type="Script" uid="uid://b41mgb1um885e" path="res://code/PZLClasses/CardRow.gd" id="12_iisww"]
+[ext_resource type="Script" uid="uid://bgfby3kuxw8n1" path="res://code/PZLClasses/OnTouch.gd" id="13_pxgad"]
+[ext_resource type="Shader" uid="uid://bifl2yo46frq1" path="res://content/fonts/materials/plastic.gdshader" id="14_jsnwm"]
+[ext_resource type="ArrayMesh" uid="uid://cffo70fth8tln" path="res://content/fonts/sphere.obj" id="15_8mjrm"]
+[ext_resource type="Shader" uid="uid://ucldpbxocwqt" path="res://content/fonts/materials/unshaded.gdshader" id="16_00upy"]
+[ext_resource type="FontFile" uid="uid://dharv2mnprj17" path="res://content/fonts/dominant.ttf" id="17_b7f2g"]
+[ext_resource type="Script" uid="uid://t063r5l72wqr" path="res://code/PZLClasses/Surface.gd" id="18_rmy4t"]
+[ext_resource type="Script" uid="uid://sdakphm7llxr" path="res://code/PZLView/StudGenerator.gd" id="19_rcj02"]
+[ext_resource type="Texture2D" uid="uid://ikts70y7qn2x" path="res://content/sky/null_plainsky_pano.png" id="20_lwlk1"]
+[ext_resource type="Script" uid="uid://bvrocxl22fy4" path="res://code/PZLClasses/Camera.gd" id="21_5u8cx"]
+[ext_resource type="AudioStream" uid="uid://cnhxadrob2ime" path="res://content/sounds/electronicpingshort.wav" id="21_qgpde"]
+[ext_resource type="Script" uid="uid://i43j8wuhony4" path="res://code/PZLClasses/HopperBin.gd" id="22_ltm44"]
+[ext_resource type="FontFile" uid="uid://bit0w8wcqjx8f" path="res://content/fonts/verdana.ttf" id="22_n8xyh"]
+[ext_resource type="Texture2D" uid="uid://dcr2c22wy4x4v" path="res://content/Images/bev_btn.png" id="23_j1a7l"]
+[ext_resource type="Texture2D" uid="uid://chmgw3mwfahq6" path="res://content/Images/bev_btn_in.png" id="24_f3dnf"]
+[ext_resource type="Texture2D" uid="uid://4xunhdtpyhgw" path="res://content/imags/btn_lock.png" id="25_nay7r"]
+[ext_resource type="Script" uid="uid://dssps5ylefqas" path="res://code/PZLGui/SwitchPanel_Leader.gd" id="25_qdrhl"]
+[ext_resource type="Script" uid="uid://2xswh40cd7es" path="res://code/PZLGui/SwitchPanel_Item.gd" id="26_7v156"]
+[ext_resource type="Texture2D" uid="uid://dgnas00xx6si0" path="res://content/imags/toolbox_left.png" id="26_aawkr"]
+[ext_resource type="Texture2D" uid="uid://cqloynqwsq3sk" path="res://content/imags/btn_lock_dn.png" id="26_vft0q"]
+[ext_resource type="Texture2D" uid="uid://bu3wltf5ntamc" path="res://content/imags/btn_zoomIn.png" id="27_cwmvy"]
+[ext_resource type="Texture2D" uid="uid://dnbb5etotdw1c" path="res://content/imags/toolbox_right.png" id="28_iisww"]
+[ext_resource type="Texture2D" uid="uid://btuyyhrjt7wdm" path="res://content/imags/btn_zoomIn_dn.png" id="28_jjqsx"]
+[ext_resource type="Texture2D" uid="uid://bjbki0aw32fiq" path="res://content/imags/btn_zoomIn_ovr.png" id="29_gcidu"]
+[ext_resource type="Texture2D" uid="uid://b3luks8uj3f8v" path="res://content/imags/btn_zoomOut.png" id="30_aa5ry"]
+[ext_resource type="Texture2D" uid="uid://clssespbjdw3c" path="res://content/imags/btn_zoomOut_dn.png" id="31_04u7v"]
+[ext_resource type="Texture2D" uid="uid://dqg3glk2y3mbx" path="res://content/imags/btn_zoomOut_ovr.png" id="32_6wdt6"]
+[ext_resource type="Texture2D" uid="uid://dsov8jr5wj2ag" path="res://content/Images/Model.png" id="32_jsnwm"]
+[ext_resource type="Texture2D" uid="uid://dtgv4jhin3nm4" path="res://content/imags/toolboxItem.png" id="32_pxgad"]
+[ext_resource type="Texture2D" uid="uid://div3b8a2yt0qn" path="res://content/imags/camera_d.png" id="33_iru3y"]
+[ext_resource type="Texture2D" uid="uid://c13db53qkq3mm" path="res://content/imags/camera_d_ovr.png" id="34_k3m7s"]
+[ext_resource type="Texture2D" uid="uid://bo5pxn33uo428" path="res://content/imags/track.png" id="35_igrmp"]
+[ext_resource type="Texture2D" uid="uid://cet22tqjo0s33" path="res://content/imags/camera.png" id="36_mfiv6"]
+[ext_resource type="Texture2D" uid="uid://b1tg51mtxhprf" path="res://content/imags/camera_u.png" id="37_jsqdi"]
+[ext_resource type="Texture2D" uid="uid://rl42mjnc4eer" path="res://content/imags/camera_u_ovr.png" id="38_76hdk"]
+[ext_resource type="Texture2D" uid="uid://b0berxdnr134g" path="res://content/imags/camera_l.png" id="39_vhsvj"]
+[ext_resource type="Texture2D" uid="uid://d23a6ps0i37df" path="res://content/imags/camera_l_ovr.png" id="40_rtotw"]
+[ext_resource type="Texture2D" uid="uid://djsrrgcy81l30" path="res://content/imags/camera_r.png" id="41_mwddf"]
+[ext_resource type="Texture2D" uid="uid://dm3yyd28ehch8" path="res://content/imags/camera_r_ovr.png" id="42_il8hl"]
+[ext_resource type="Texture2D" uid="uid://dul2mbtodwkjv" path="res://content/Images/bev_itemovr.png" id="43_ee4nh"]
+[ext_resource type="Texture2D" uid="uid://c3ono25145xlv" path="res://content/Images/bev_itemsel.png" id="44_62hqo"]
+[ext_resource type="Texture2D" uid="uid://btfb6hwhto1de" path="res://content/imags/btn_help.png" id="45_78026"]
+[ext_resource type="Texture2D" uid="uid://dhy26r00h1euf" path="res://content/imags/btn_help_dn.png" id="46_da2b0"]
+[ext_resource type="Texture2D" uid="uid://b8aodgq6vf0s5" path="res://content/imags/btn_help_ovr.png" id="47_0wvn4"]
+[ext_resource type="Texture2D" uid="uid://wryuqofrpypt" path="res://content/imags/btn_help_ds.png" id="48_fxpp4"]
+[ext_resource type="Script" uid="uid://01n2oh3ca6kt" path="res://code/PZLGui/RadioMenu_Leader.gd" id="49_aawkr"]
+[ext_resource type="Texture2D" uid="uid://dpsl7shg5p1fg" path="res://content/imags/btn_sit.png" id="49_n4hr1"]
+[ext_resource type="Texture2D" uid="uid://dfouu7n3un4y3" path="res://content/imags/btn_sit_dn.png" id="50_7hqrv"]
+[ext_resource type="Texture2D" uid="uid://6y4qm3gcj2ki" path="res://content/imags/btn_sit_ovr.png" id="51_8e6pj"]
+[ext_resource type="Texture2D" uid="uid://sw6dhiwdtbvm" path="res://content/imags/btn_stand.png" id="52_7ty26"]
+[ext_resource type="Script" uid="uid://cw2dosojh43om" path="res://code/PZLGui/RadioMenu_Item.gd" id="52_iisww"]
+[ext_resource type="Texture2D" uid="uid://d3qg3k6c6jd4r" path="res://content/imags/btn_stand_dn.png" id="53_6cnjn"]
+[ext_resource type="Texture2D" uid="uid://dwvqkoq568fid" path="res://content/imags/btn_stand_ovr.png" id="54_0wrpc"]
+[ext_resource type="Texture2D" uid="uid://c04lxl6rniiqp" path="res://content/imags/btn_ladder.png" id="55_l2ge4"]
+[ext_resource type="Texture2D" uid="uid://cu8qmfq0y3xsr" path="res://content/imags/btn_ladder_dn.png" id="56_d5adx"]
+[ext_resource type="Texture2D" uid="uid://d2o4xjff5olof" path="res://content/imags/btn_ladder_ovr.png" id="57_8ftax"]
+[ext_resource type="Texture2D" uid="uid://cy0dakq601o7q" path="res://content/imags/btn_go.png" id="58_bw6b6"]
+[ext_resource type="Texture2D" uid="uid://btx1tvqam7u5b" path="res://content/imags/btn_go_dn.png" id="59_o5hat"]
+[ext_resource type="Texture2D" uid="uid://cegl1ghdcefqg" path="res://content/imags/btn_go_ovr.png" id="60_ujhwj"]
+[ext_resource type="Texture2D" uid="uid://cagjfmap8v30a" path="res://content/imags/btn_go_ds.png" id="61_7t5oo"]
+[ext_resource type="Texture2D" uid="uid://d3l43ehtv2pu0" path="res://content/imags/btn_stop.png" id="62_idfef"]
+[ext_resource type="Texture2D" uid="uid://b3y451f6hm1lw" path="res://content/imags/btn_stop_dn.png" id="63_74lqv"]
+[ext_resource type="Texture2D" uid="uid://d0a1kl3o80yil" path="res://content/imags/btn_stop_ovr.png" id="64_76jtl"]
+[ext_resource type="Texture2D" uid="uid://cj8648scfhhdd" path="res://content/imags/btn_stop_ds.png" id="65_1u0en"]
+[ext_resource type="Texture2D" uid="uid://bgg4gg5in4h5n" path="res://content/imags/btn_reset.png" id="66_bii4f"]
+[ext_resource type="Texture2D" uid="uid://cr8q7xwmkssns" path="res://content/imags/btn_reset_dn.png" id="67_et3vs"]
+[ext_resource type="Texture2D" uid="uid://cvsl2wpw8reih" path="res://content/imags/btn_reset_ovr.png" id="68_hiljg"]
+[ext_resource type="Texture2D" uid="uid://bl1k52rvq6bcp" path="res://content/imags/btn_reset_ds.png" id="69_yuaf8"]
+[ext_resource type="Texture2D" uid="uid://btuvoo6n2ctf2" path="res://content/imags/btn_moveUp.png" id="70_k5uq8"]
+[ext_resource type="Texture2D" uid="uid://d23qhu6gpm6mx" path="res://content/imags/btn_moveUp_ovr.png" id="71_2q8xw"]
+[ext_resource type="Texture2D" uid="uid://bk65shpnasv5w" path="res://content/imags/btn_moveUp_ds.png" id="72_rl7up"]
+[ext_resource type="Texture2D" uid="uid://d1ffaeb80aoax" path="res://content/imags/block_ovr.png" id="73_vrtrq"]
+[ext_resource type="Texture2D" uid="uid://vqo4wwwsvlm2" path="res://content/imags/block.png" id="74_jqaru"]
+[ext_resource type="Texture2D" uid="uid://fgt3xi6114da" path="res://content/imags/btn_moveDn.png" id="75_pme4u"]
+[ext_resource type="Texture2D" uid="uid://d3h4y5tlmxbx" path="res://content/imags/btn_moveDn_ovr.png" id="76_u1gqr"]
+[ext_resource type="Texture2D" uid="uid://dqiklnbu5pmay" path="res://content/imags/btn_moveDn_ds.png" id="77_e4ttt"]
+[ext_resource type="Texture2D" uid="uid://dl1d3s4hrrgwb" path="res://content/imags/btn_rtate.png" id="78_8y8fo"]
+[ext_resource type="Texture2D" uid="uid://c6vtdogsk5pfy" path="res://content/imags/btn_rtate_ovr.png" id="79_s64tu"]
+[ext_resource type="Texture2D" uid="uid://sp1mmeeblq6g" path="res://content/imags/btn_rtate_ds.png" id="80_00qmu"]
+[ext_resource type="Texture2D" uid="uid://daqfnbjplrsiw" path="res://content/imags/btn_tilt.png" id="81_3l1fx"]
+[ext_resource type="Texture2D" uid="uid://3cv6xwcsvuso" path="res://content/imags/btn_tilt_ovr.png" id="82_gn1ug"]
+[ext_resource type="Texture2D" uid="uid://sgit816a4sib" path="res://content/imags/btn_tilt_ds.png" id="83_y0y7w"]
+[ext_resource type="Texture2D" uid="uid://ds0gnqogfkd03" path="res://content/imags/btn_trash.png" id="84_vycp7"]
+[ext_resource type="Texture2D" uid="uid://c7o82rn7jgru0" path="res://content/imags/btn_trash_dn.png" id="85_f56f2"]
+[ext_resource type="Texture2D" uid="uid://bcluyduis8tdl" path="res://content/imags/btn_trash_ovr.png" id="86_uc37k"]
+[ext_resource type="Theme" uid="uid://d2si3sltp1ri2" path="res://code/PZLGui/pzls.tres" id="86_y1ftc"]
+[ext_resource type="Texture2D" uid="uid://but5j88nvr72i" path="res://content/imags/btn_trash_ds.png" id="87_ffj3l"]
+[ext_resource type="FontFile" uid="uid://b3c5vgofupiyd" path="res://content/fonts/verdanab.ttf" id="88_jnjvk"]
+[ext_resource type="Texture2D" uid="uid://cknjo2va7oary" path="res://content/imags/close.png" id="89_k6cgs"]
+[ext_resource type="Script" uid="uid://ctgrsk0la44gb" path="res://code/PZLGui/ModalHandler.gd" id="90_d7omm"]
+[ext_resource type="Texture2D" uid="uid://bnbr4gk2fcqmg" path="res://content/imags/close_ovr.png" id="90_j5seg"]
+[ext_resource type="Texture2D" uid="uid://by77622v4lbcs" path="res://content/Images/Instance.png" id="91_1vdn6"]
+[ext_resource type="Texture2D" uid="uid://ceqon1x4fbbm4" path="res://content/Images/toolboxref.png" id="100_7v156"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_kl7dr"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7ln74"]
+render_priority = 0
+shader = ExtResource("14_jsnwm")
+shader_parameter/albedo_texture_size = Vector2i(0, 0)
+shader_parameter/point_size = 1.0
+shader_parameter/roughness = 0.8650000410875
+shader_parameter/metallic_texture_channel = Vector4(1, 0, 0, 0)
+shader_parameter/specular = 0.499999988824
+shader_parameter/metallic = 0.0
+shader_parameter/uv1_scale = Vector3(1, 1, 1)
+shader_parameter/uv1_offset = Vector3(0, 0, 0)
+shader_parameter/uv2_scale = Vector3(1, 1, 1)
+shader_parameter/uv2_offset = Vector3(0, 0, 0)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pmhfd"]
+size = Vector3(2, 1, 4)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_y1ftc"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_85g4r"]
+height = 1.0
+radial_segments = 14
+rings = 0
+
+[sub_resource type="QuadMesh" id="QuadMesh_l8t4q"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3ad6i"]
+render_priority = 0
+shader = ExtResource("16_00upy")
+shader_parameter/albedo_texture_size = Vector2i(0, 0)
+shader_parameter/point_size = 1.0
+shader_parameter/roughness = 1.0
+shader_parameter/metallic_texture_channel = Vector4(1, 0, 0, 0)
+shader_parameter/specular = 0.0
+shader_parameter/metallic = 0.0
+shader_parameter/uv1_scale = Vector3(1, 1, 1)
+shader_parameter/uv1_offset = Vector3(0, 0, 0)
+shader_parameter/uv2_scale = Vector3(1, 1, 1)
+shader_parameter/uv2_offset = Vector3(0, 0, 0)
+
+[sub_resource type="QuadMesh" id="QuadMesh_wlxet"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_y1ftc"]
+_surfaces = [{
+"aabb": AABB(-0.8, 0, -1.8, 1.6, 0.15, 3.6),
+"format": 34359738375,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 288,
+"vertex_data": PackedByteArray("zcxMv5qZGT5mZua/zcxMvpqZGT5mZua/zcxMvpqZGT6amZm/zcxMv5qZGT5mZua/zcxMvpqZGT6amZm/zcxMv5qZGT6amZm/zcxMvwAAAACamZm/zcxMvgAAAACamZm/zcxMvgAAAABmZua/zcxMvwAAAACamZm/zcxMvgAAAABmZua/zcxMvwAAAABmZua/zcxMvgAAAABmZua/zcxMv5qZGT5mZua/zcxMvwAAAABmZua/zcxMvgAAAABmZua/zcxMvpqZGT5mZua/zcxMv5qZGT5mZua/zcxMvwAAAACamZm/zcxMvpqZGT6amZm/zcxMvgAAAACamZm/zcxMvwAAAACamZm/zcxMv5qZGT6amZm/zcxMvpqZGT6amZm/zcxMvwAAAABmZua/zcxMv5qZGT6amZm/zcxMvwAAAACamZm/zcxMvwAAAABmZua/zcxMv5qZGT5mZua/zcxMv5qZGT6amZm/zcxMvgAAAACamZm/zcxMvpqZGT5mZua/zcxMvgAAAABmZua/zcxMvgAAAACamZm/zcxMvpqZGT6amZm/zcxMvpqZGT5mZua/zcxMv5qZGT7NzEy/zcxMvpqZGT7NzEy/zcxMvpqZGT7NzEy+zcxMv5qZGT7NzEy/zcxMvpqZGT7NzEy+zcxMv5qZGT7NzEy+zcxMvwAAAADNzEy+zcxMvgAAAADNzEy+zcxMvgAAAADNzEy/zcxMvwAAAADNzEy+zcxMvgAAAADNzEy/zcxMvwAAAADNzEy/zcxMvgAAAADNzEy/zcxMv5qZGT7NzEy/zcxMvwAAAADNzEy/zcxMvgAAAADNzEy/zcxMvpqZGT7NzEy/zcxMv5qZGT7NzEy/zcxMvwAAAADNzEy+zcxMvpqZGT7NzEy+zcxMvgAAAADNzEy+zcxMvwAAAADNzEy+zcxMv5qZGT7NzEy+zcxMvpqZGT7NzEy+zcxMvwAAAADNzEy/zcxMv5qZGT7NzEy+zcxMvwAAAADNzEy+zcxMvwAAAADNzEy/zcxMv5qZGT7NzEy/zcxMv5qZGT7NzEy+zcxMvgAAAADNzEy+zcxMvpqZGT7NzEy/zcxMvgAAAADNzEy/zcxMvgAAAADNzEy+zcxMvpqZGT7NzEy+zcxMvpqZGT7NzEy/zcxMv5qZGT7NzEw+zcxMvpqZGT7NzEw+zcxMvpqZGT7NzEw/zcxMv5qZGT7NzEw+zcxMvpqZGT7NzEw/zcxMv5qZGT7NzEw/zcxMvwAAAADNzEw/zcxMvgAAAADNzEw/zcxMvgAAAADNzEw+zcxMvwAAAADNzEw/zcxMvgAAAADNzEw+zcxMvwAAAADNzEw+zcxMvgAAAADNzEw+zcxMv5qZGT7NzEw+zcxMvwAAAADNzEw+zcxMvgAAAADNzEw+zcxMvpqZGT7NzEw+zcxMv5qZGT7NzEw+zcxMvwAAAADNzEw/zcxMvpqZGT7NzEw/zcxMvgAAAADNzEw/zcxMvwAAAADNzEw/zcxMv5qZGT7NzEw/zcxMvpqZGT7NzEw/zcxMvwAAAADNzEw+zcxMv5qZGT7NzEw/zcxMvwAAAADNzEw/zcxMvwAAAADNzEw+zcxMv5qZGT7NzEw+zcxMv5qZGT7NzEw/zcxMvgAAAADNzEw/zcxMvpqZGT7NzEw+zcxMvgAAAADNzEw+zcxMvgAAAADNzEw/zcxMvpqZGT7NzEw/zcxMvpqZGT7NzEw+zcxMv5qZGT6amZk/zcxMvpqZGT6amZk/zcxMvpqZGT5mZuY/zcxMv5qZGT6amZk/zcxMvpqZGT5mZuY/zcxMv5qZGT5mZuY/zcxMvwAAAABmZuY/zcxMvgAAAABmZuY/zcxMvgAAAACamZk/zcxMvwAAAABmZuY/zcxMvgAAAACamZk/zcxMvwAAAACamZk/zcxMvgAAAACamZk/zcxMv5qZGT6amZk/zcxMvwAAAACamZk/zcxMvgAAAACamZk/zcxMvpqZGT6amZk/zcxMv5qZGT6amZk/zcxMvwAAAABmZuY/zcxMvpqZGT5mZuY/zcxMvgAAAABmZuY/zcxMvwAAAABmZuY/zcxMv5qZGT5mZuY/zcxMvpqZGT5mZuY/zcxMvwAAAACamZk/zcxMv5qZGT5mZuY/zcxMvwAAAABmZuY/zcxMvwAAAACamZk/zcxMv5qZGT6amZk/zcxMv5qZGT5mZuY/zcxMvgAAAABmZuY/zcxMvpqZGT6amZk/zcxMvgAAAACamZk/zcxMvgAAAABmZuY/zcxMvpqZGT5mZuY/zcxMvpqZGT6amZk/zcxMPpqZGT5mZua/zcxMP5qZGT5mZua/zcxMP5qZGT6amZm/zcxMPpqZGT5mZua/zcxMP5qZGT6amZm/zcxMPpqZGT6amZm/zcxMPgAAAACamZm/zcxMPwAAAACamZm/zcxMPwAAAABmZua/zcxMPgAAAACamZm/zcxMPwAAAABmZua/zcxMPgAAAABmZua/zcxMPwAAAABmZua/zcxMPpqZGT5mZua/zcxMPgAAAABmZua/zcxMPwAAAABmZua/zcxMP5qZGT5mZua/zcxMPpqZGT5mZua/zcxMPgAAAACamZm/zcxMP5qZGT6amZm/zcxMPwAAAACamZm/zcxMPgAAAACamZm/zcxMPpqZGT6amZm/zcxMP5qZGT6amZm/zcxMPgAAAABmZua/zcxMPpqZGT6amZm/zcxMPgAAAACamZm/zcxMPgAAAABmZua/zcxMPpqZGT5mZua/zcxMPpqZGT6amZm/zcxMPwAAAACamZm/zcxMP5qZGT5mZua/zcxMPwAAAABmZua/zcxMPwAAAACamZm/zcxMP5qZGT6amZm/zcxMP5qZGT5mZua/zcxMPpqZGT7NzEy/zcxMP5qZGT7NzEy/zcxMP5qZGT7NzEy+zcxMPpqZGT7NzEy/zcxMP5qZGT7NzEy+zcxMPpqZGT7NzEy+zcxMPgAAAADNzEy+zcxMPwAAAADNzEy+zcxMPwAAAADNzEy/zcxMPgAAAADNzEy+zcxMPwAAAADNzEy/zcxMPgAAAADNzEy/zcxMPwAAAADNzEy/zcxMPpqZGT7NzEy/zcxMPgAAAADNzEy/zcxMPwAAAADNzEy/zcxMP5qZGT7NzEy/zcxMPpqZGT7NzEy/zcxMPgAAAADNzEy+zcxMP5qZGT7NzEy+zcxMPwAAAADNzEy+zcxMPgAAAADNzEy+zcxMPpqZGT7NzEy+zcxMP5qZGT7NzEy+zcxMPgAAAADNzEy/zcxMPpqZGT7NzEy+zcxMPgAAAADNzEy+zcxMPgAAAADNzEy/zcxMPpqZGT7NzEy/zcxMPpqZGT7NzEy+zcxMPwAAAADNzEy+zcxMP5qZGT7NzEy/zcxMPwAAAADNzEy/zcxMPwAAAADNzEy+zcxMP5qZGT7NzEy+zcxMP5qZGT7NzEy/zcxMPpqZGT7NzEw+zcxMP5qZGT7NzEw+zcxMP5qZGT7NzEw/zcxMPpqZGT7NzEw+zcxMP5qZGT7NzEw/zcxMPpqZGT7NzEw/zcxMPgAAAADNzEw/zcxMPwAAAADNzEw/zcxMPwAAAADNzEw+zcxMPgAAAADNzEw/zcxMPwAAAADNzEw+zcxMPgAAAADNzEw+zcxMPwAAAADNzEw+zcxMPpqZGT7NzEw+zcxMPgAAAADNzEw+zcxMPwAAAADNzEw+zcxMP5qZGT7NzEw+zcxMPpqZGT7NzEw+zcxMPgAAAADNzEw/zcxMP5qZGT7NzEw/zcxMPwAAAADNzEw/zcxMPgAAAADNzEw/zcxMPpqZGT7NzEw/zcxMP5qZGT7NzEw/zcxMPgAAAADNzEw+zcxMPpqZGT7NzEw/zcxMPgAAAADNzEw/zcxMPgAAAADNzEw+zcxMPpqZGT7NzEw+zcxMPpqZGT7NzEw/zcxMPwAAAADNzEw/zcxMP5qZGT7NzEw+zcxMPwAAAADNzEw+zcxMPwAAAADNzEw/zcxMP5qZGT7NzEw/zcxMP5qZGT7NzEw+zcxMPpqZGT6amZk/zcxMP5qZGT6amZk/zcxMP5qZGT5mZuY/zcxMPpqZGT6amZk/zcxMP5qZGT5mZuY/zcxMPpqZGT5mZuY/zcxMPgAAAABmZuY/zcxMPwAAAABmZuY/zcxMPwAAAACamZk/zcxMPgAAAABmZuY/zcxMPwAAAACamZk/zcxMPgAAAACamZk/zcxMPwAAAACamZk/zcxMPpqZGT6amZk/zcxMPgAAAACamZk/zcxMPwAAAACamZk/zcxMP5qZGT6amZk/zcxMPpqZGT6amZk/zcxMPgAAAABmZuY/zcxMP5qZGT5mZuY/zcxMPwAAAABmZuY/zcxMPgAAAABmZuY/zcxMPpqZGT5mZuY/zcxMP5qZGT5mZuY/zcxMPgAAAACamZk/zcxMPpqZGT5mZuY/zcxMPgAAAABmZuY/zcxMPgAAAACamZk/zcxMPpqZGT6amZk/zcxMPpqZGT5mZuY/zcxMPwAAAABmZuY/zcxMP5qZGT6amZk/zcxMPwAAAACamZk/zcxMPwAAAABmZuY/zcxMP5qZGT5mZuY/zcxMP5qZGT6amZk//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/")
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tyigw"]
+size = Vector3(1.8, 0.125, 3.8)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_eurom"]
+_surfaces = [{
+"aabb": AABB(-0.8, 0, -1.8, 1.6, 0.15, 3.6),
+"format": 34359738375,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 288,
+"vertex_data": PackedByteArray("zcxMv5qZGT5mZua/zcxMvpqZGT5mZua/zcxMvpqZGT6amZm/zcxMv5qZGT5mZua/zcxMvpqZGT6amZm/zcxMv5qZGT6amZm/zcxMvwAAAACamZm/zcxMvgAAAACamZm/zcxMvgAAAABmZua/zcxMvwAAAACamZm/zcxMvgAAAABmZua/zcxMvwAAAABmZua/zcxMvgAAAABmZua/zcxMv5qZGT5mZua/zcxMvwAAAABmZua/zcxMvgAAAABmZua/zcxMvpqZGT5mZua/zcxMv5qZGT5mZua/zcxMvwAAAACamZm/zcxMvpqZGT6amZm/zcxMvgAAAACamZm/zcxMvwAAAACamZm/zcxMv5qZGT6amZm/zcxMvpqZGT6amZm/zcxMvwAAAABmZua/zcxMv5qZGT6amZm/zcxMvwAAAACamZm/zcxMvwAAAABmZua/zcxMv5qZGT5mZua/zcxMv5qZGT6amZm/zcxMvgAAAACamZm/zcxMvpqZGT5mZua/zcxMvgAAAABmZua/zcxMvgAAAACamZm/zcxMvpqZGT6amZm/zcxMvpqZGT5mZua/zcxMv5qZGT7NzEy/zcxMvpqZGT7NzEy/zcxMvpqZGT7NzEy+zcxMv5qZGT7NzEy/zcxMvpqZGT7NzEy+zcxMv5qZGT7NzEy+zcxMvwAAAADNzEy+zcxMvgAAAADNzEy+zcxMvgAAAADNzEy/zcxMvwAAAADNzEy+zcxMvgAAAADNzEy/zcxMvwAAAADNzEy/zcxMvgAAAADNzEy/zcxMv5qZGT7NzEy/zcxMvwAAAADNzEy/zcxMvgAAAADNzEy/zcxMvpqZGT7NzEy/zcxMv5qZGT7NzEy/zcxMvwAAAADNzEy+zcxMvpqZGT7NzEy+zcxMvgAAAADNzEy+zcxMvwAAAADNzEy+zcxMv5qZGT7NzEy+zcxMvpqZGT7NzEy+zcxMvwAAAADNzEy/zcxMv5qZGT7NzEy+zcxMvwAAAADNzEy+zcxMvwAAAADNzEy/zcxMv5qZGT7NzEy/zcxMv5qZGT7NzEy+zcxMvgAAAADNzEy+zcxMvpqZGT7NzEy/zcxMvgAAAADNzEy/zcxMvgAAAADNzEy+zcxMvpqZGT7NzEy+zcxMvpqZGT7NzEy/zcxMv5qZGT7NzEw+zcxMvpqZGT7NzEw+zcxMvpqZGT7NzEw/zcxMv5qZGT7NzEw+zcxMvpqZGT7NzEw/zcxMv5qZGT7NzEw/zcxMvwAAAADNzEw/zcxMvgAAAADNzEw/zcxMvgAAAADNzEw+zcxMvwAAAADNzEw/zcxMvgAAAADNzEw+zcxMvwAAAADNzEw+zcxMvgAAAADNzEw+zcxMv5qZGT7NzEw+zcxMvwAAAADNzEw+zcxMvgAAAADNzEw+zcxMvpqZGT7NzEw+zcxMv5qZGT7NzEw+zcxMvwAAAADNzEw/zcxMvpqZGT7NzEw/zcxMvgAAAADNzEw/zcxMvwAAAADNzEw/zcxMv5qZGT7NzEw/zcxMvpqZGT7NzEw/zcxMvwAAAADNzEw+zcxMv5qZGT7NzEw/zcxMvwAAAADNzEw/zcxMvwAAAADNzEw+zcxMv5qZGT7NzEw+zcxMv5qZGT7NzEw/zcxMvgAAAADNzEw/zcxMvpqZGT7NzEw+zcxMvgAAAADNzEw+zcxMvgAAAADNzEw/zcxMvpqZGT7NzEw/zcxMvpqZGT7NzEw+zcxMv5qZGT6amZk/zcxMvpqZGT6amZk/zcxMvpqZGT5mZuY/zcxMv5qZGT6amZk/zcxMvpqZGT5mZuY/zcxMv5qZGT5mZuY/zcxMvwAAAABmZuY/zcxMvgAAAABmZuY/zcxMvgAAAACamZk/zcxMvwAAAABmZuY/zcxMvgAAAACamZk/zcxMvwAAAACamZk/zcxMvgAAAACamZk/zcxMv5qZGT6amZk/zcxMvwAAAACamZk/zcxMvgAAAACamZk/zcxMvpqZGT6amZk/zcxMv5qZGT6amZk/zcxMvwAAAABmZuY/zcxMvpqZGT5mZuY/zcxMvgAAAABmZuY/zcxMvwAAAABmZuY/zcxMv5qZGT5mZuY/zcxMvpqZGT5mZuY/zcxMvwAAAACamZk/zcxMv5qZGT5mZuY/zcxMvwAAAABmZuY/zcxMvwAAAACamZk/zcxMv5qZGT6amZk/zcxMv5qZGT5mZuY/zcxMvgAAAABmZuY/zcxMvpqZGT6amZk/zcxMvgAAAACamZk/zcxMvgAAAABmZuY/zcxMvpqZGT5mZuY/zcxMvpqZGT6amZk/zcxMPpqZGT5mZua/zcxMP5qZGT5mZua/zcxMP5qZGT6amZm/zcxMPpqZGT5mZua/zcxMP5qZGT6amZm/zcxMPpqZGT6amZm/zcxMPgAAAACamZm/zcxMPwAAAACamZm/zcxMPwAAAABmZua/zcxMPgAAAACamZm/zcxMPwAAAABmZua/zcxMPgAAAABmZua/zcxMPwAAAABmZua/zcxMPpqZGT5mZua/zcxMPgAAAABmZua/zcxMPwAAAABmZua/zcxMP5qZGT5mZua/zcxMPpqZGT5mZua/zcxMPgAAAACamZm/zcxMP5qZGT6amZm/zcxMPwAAAACamZm/zcxMPgAAAACamZm/zcxMPpqZGT6amZm/zcxMP5qZGT6amZm/zcxMPgAAAABmZua/zcxMPpqZGT6amZm/zcxMPgAAAACamZm/zcxMPgAAAABmZua/zcxMPpqZGT5mZua/zcxMPpqZGT6amZm/zcxMPwAAAACamZm/zcxMP5qZGT5mZua/zcxMPwAAAABmZua/zcxMPwAAAACamZm/zcxMP5qZGT6amZm/zcxMP5qZGT5mZua/zcxMPpqZGT7NzEy/zcxMP5qZGT7NzEy/zcxMP5qZGT7NzEy+zcxMPpqZGT7NzEy/zcxMP5qZGT7NzEy+zcxMPpqZGT7NzEy+zcxMPgAAAADNzEy+zcxMPwAAAADNzEy+zcxMPwAAAADNzEy/zcxMPgAAAADNzEy+zcxMPwAAAADNzEy/zcxMPgAAAADNzEy/zcxMPwAAAADNzEy/zcxMPpqZGT7NzEy/zcxMPgAAAADNzEy/zcxMPwAAAADNzEy/zcxMP5qZGT7NzEy/zcxMPpqZGT7NzEy/zcxMPgAAAADNzEy+zcxMP5qZGT7NzEy+zcxMPwAAAADNzEy+zcxMPgAAAADNzEy+zcxMPpqZGT7NzEy+zcxMP5qZGT7NzEy+zcxMPgAAAADNzEy/zcxMPpqZGT7NzEy+zcxMPgAAAADNzEy+zcxMPgAAAADNzEy/zcxMPpqZGT7NzEy/zcxMPpqZGT7NzEy+zcxMPwAAAADNzEy+zcxMP5qZGT7NzEy/zcxMPwAAAADNzEy/zcxMPwAAAADNzEy+zcxMP5qZGT7NzEy+zcxMP5qZGT7NzEy/zcxMPpqZGT7NzEw+zcxMP5qZGT7NzEw+zcxMP5qZGT7NzEw/zcxMPpqZGT7NzEw+zcxMP5qZGT7NzEw/zcxMPpqZGT7NzEw/zcxMPgAAAADNzEw/zcxMPwAAAADNzEw/zcxMPwAAAADNzEw+zcxMPgAAAADNzEw/zcxMPwAAAADNzEw+zcxMPgAAAADNzEw+zcxMPwAAAADNzEw+zcxMPpqZGT7NzEw+zcxMPgAAAADNzEw+zcxMPwAAAADNzEw+zcxMP5qZGT7NzEw+zcxMPpqZGT7NzEw+zcxMPgAAAADNzEw/zcxMP5qZGT7NzEw/zcxMPwAAAADNzEw/zcxMPgAAAADNzEw/zcxMPpqZGT7NzEw/zcxMP5qZGT7NzEw/zcxMPgAAAADNzEw+zcxMPpqZGT7NzEw/zcxMPgAAAADNzEw/zcxMPgAAAADNzEw+zcxMPpqZGT7NzEw+zcxMPpqZGT7NzEw/zcxMPwAAAADNzEw/zcxMP5qZGT7NzEw+zcxMPwAAAADNzEw+zcxMPwAAAADNzEw/zcxMP5qZGT7NzEw/zcxMP5qZGT7NzEw+zcxMPpqZGT6amZk/zcxMP5qZGT6amZk/zcxMP5qZGT5mZuY/zcxMPpqZGT6amZk/zcxMP5qZGT5mZuY/zcxMPpqZGT5mZuY/zcxMPgAAAABmZuY/zcxMPwAAAABmZuY/zcxMPwAAAACamZk/zcxMPgAAAABmZuY/zcxMPwAAAACamZk/zcxMPgAAAACamZk/zcxMPwAAAACamZk/zcxMPpqZGT6amZk/zcxMPgAAAACamZk/zcxMPwAAAACamZk/zcxMP5qZGT6amZk/zcxMPpqZGT6amZk/zcxMPgAAAABmZuY/zcxMP5qZGT5mZuY/zcxMPwAAAABmZuY/zcxMPgAAAABmZuY/zcxMPpqZGT5mZuY/zcxMP5qZGT5mZuY/zcxMPgAAAACamZk/zcxMPpqZGT5mZuY/zcxMPgAAAABmZuY/zcxMPgAAAACamZk/zcxMPpqZGT6amZk/zcxMPpqZGT5mZuY/zcxMPwAAAABmZuY/zcxMP5qZGT6amZk/zcxMPwAAAACamZk/zcxMPwAAAABmZuY/zcxMP5qZGT5mZuY/zcxMP5qZGT6amZk//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/")
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m51kl"]
+size = Vector3(1.8, 0.125, 3.8)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_6ev1u"]
+_surfaces = [{
+"aabb": AABB(-0.8, 0, -0.3, 1.6, 0.15, 0.6),
+"format": 34359738375,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 72,
+"vertex_data": PackedByteArray("zcxMv5qZGT6amZm+zcxMvpqZGT6amZm+zcxMvpqZGT6amZk+zcxMv5qZGT6amZm+zcxMvpqZGT6amZk+zcxMv5qZGT6amZk+zcxMvwAAAACamZk+zcxMvgAAAACamZk+zcxMvgAAAACamZm+zcxMvwAAAACamZk+zcxMvgAAAACamZm+zcxMvwAAAACamZm+zcxMvgAAAACamZm+zcxMv5qZGT6amZm+zcxMvwAAAACamZm+zcxMvgAAAACamZm+zcxMvpqZGT6amZm+zcxMv5qZGT6amZm+zcxMvwAAAACamZk+zcxMvpqZGT6amZk+zcxMvgAAAACamZk+zcxMvwAAAACamZk+zcxMv5qZGT6amZk+zcxMvpqZGT6amZk+zcxMvwAAAACamZm+zcxMv5qZGT6amZk+zcxMvwAAAACamZk+zcxMvwAAAACamZm+zcxMv5qZGT6amZm+zcxMv5qZGT6amZk+zcxMvgAAAACamZk+zcxMvpqZGT6amZm+zcxMvgAAAACamZm+zcxMvgAAAACamZk+zcxMvpqZGT6amZk+zcxMvpqZGT6amZm+zcxMPpqZGT6amZm+zcxMP5qZGT6amZm+zcxMP5qZGT6amZk+zcxMPpqZGT6amZm+zcxMP5qZGT6amZk+zcxMPpqZGT6amZk+zcxMPgAAAACamZk+zcxMPwAAAACamZk+zcxMPwAAAACamZm+zcxMPgAAAACamZk+zcxMPwAAAACamZm+zcxMPgAAAACamZm+zcxMPwAAAACamZm+zcxMPpqZGT6amZm+zcxMPgAAAACamZm+zcxMPwAAAACamZm+zcxMP5qZGT6amZm+zcxMPpqZGT6amZm+zcxMPgAAAACamZk+zcxMP5qZGT6amZk+zcxMPwAAAACamZk+zcxMPgAAAACamZk+zcxMPpqZGT6amZk+zcxMP5qZGT6amZk+zcxMPgAAAACamZm+zcxMPpqZGT6amZk+zcxMPgAAAACamZk+zcxMPgAAAACamZm+zcxMPpqZGT6amZm+zcxMPpqZGT6amZk+zcxMPwAAAACamZk+zcxMP5qZGT6amZm+zcxMPwAAAACamZm+zcxMPwAAAACamZk+zcxMP5qZGT6amZk+zcxMP5qZGT6amZm+/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/")
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_00wwt"]
+size = Vector3(1.8, 0.125, 0.8)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_1s0je"]
+_surfaces = [{
+"aabb": AABB(-0.8, 0, -0.3, 1.6, 0.15, 0.6),
+"format": 34359738375,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 72,
+"vertex_data": PackedByteArray("zcxMv5qZGT6amZm+zcxMvpqZGT6amZm+zcxMvpqZGT6amZk+zcxMv5qZGT6amZm+zcxMvpqZGT6amZk+zcxMv5qZGT6amZk+zcxMvwAAAACamZk+zcxMvgAAAACamZk+zcxMvgAAAACamZm+zcxMvwAAAACamZk+zcxMvgAAAACamZm+zcxMvwAAAACamZm+zcxMvgAAAACamZm+zcxMv5qZGT6amZm+zcxMvwAAAACamZm+zcxMvgAAAACamZm+zcxMvpqZGT6amZm+zcxMv5qZGT6amZm+zcxMvwAAAACamZk+zcxMvpqZGT6amZk+zcxMvgAAAACamZk+zcxMvwAAAACamZk+zcxMv5qZGT6amZk+zcxMvpqZGT6amZk+zcxMvwAAAACamZm+zcxMv5qZGT6amZk+zcxMvwAAAACamZk+zcxMvwAAAACamZm+zcxMv5qZGT6amZm+zcxMv5qZGT6amZk+zcxMvgAAAACamZk+zcxMvpqZGT6amZm+zcxMvgAAAACamZm+zcxMvgAAAACamZk+zcxMvpqZGT6amZk+zcxMvpqZGT6amZm+zcxMPpqZGT6amZm+zcxMP5qZGT6amZm+zcxMP5qZGT6amZk+zcxMPpqZGT6amZm+zcxMP5qZGT6amZk+zcxMPpqZGT6amZk+zcxMPgAAAACamZk+zcxMPwAAAACamZk+zcxMPwAAAACamZm+zcxMPgAAAACamZk+zcxMPwAAAACamZm+zcxMPgAAAACamZm+zcxMPwAAAACamZm+zcxMPpqZGT6amZm+zcxMPgAAAACamZm+zcxMPwAAAACamZm+zcxMP5qZGT6amZm+zcxMPpqZGT6amZm+zcxMPgAAAACamZk+zcxMP5qZGT6amZk+zcxMPwAAAACamZk+zcxMPgAAAACamZk+zcxMPpqZGT6amZk+zcxMP5qZGT6amZk+zcxMPgAAAACamZm+zcxMPpqZGT6amZk+zcxMPgAAAACamZk+zcxMPgAAAACamZm+zcxMPpqZGT6amZm+zcxMPpqZGT6amZk+zcxMPwAAAACamZk+zcxMP5qZGT6amZm+zcxMPwAAAACamZm+zcxMPwAAAACamZk+zcxMP5qZGT6amZk+zcxMP5qZGT6amZm+/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/")
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_an2of"]
+size = Vector3(1.8, 0.125, 0.8)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_qdrhl"]
+_surfaces = [{
+"aabb": AABB(-1.8, 0, -0.3, 3.6, 0.15, 0.6),
+"format": 34359738375,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 144,
+"vertex_data": PackedByteArray("Zmbmv5qZGT6amZm+mpmZv5qZGT6amZm+mpmZv5qZGT6amZk+Zmbmv5qZGT6amZm+mpmZv5qZGT6amZk+Zmbmv5qZGT6amZk+ZmbmvwAAAACamZk+mpmZvwAAAACamZk+mpmZvwAAAACamZm+ZmbmvwAAAACamZk+mpmZvwAAAACamZm+ZmbmvwAAAACamZm+mpmZvwAAAACamZm+Zmbmv5qZGT6amZm+ZmbmvwAAAACamZm+mpmZvwAAAACamZm+mpmZv5qZGT6amZm+Zmbmv5qZGT6amZm+ZmbmvwAAAACamZk+mpmZv5qZGT6amZk+mpmZvwAAAACamZk+ZmbmvwAAAACamZk+Zmbmv5qZGT6amZk+mpmZv5qZGT6amZk+ZmbmvwAAAACamZm+Zmbmv5qZGT6amZk+ZmbmvwAAAACamZk+ZmbmvwAAAACamZm+Zmbmv5qZGT6amZm+Zmbmv5qZGT6amZk+mpmZvwAAAACamZk+mpmZv5qZGT6amZm+mpmZvwAAAACamZm+mpmZvwAAAACamZk+mpmZv5qZGT6amZk+mpmZv5qZGT6amZm+zcxMv5qZGT6amZm+zcxMvpqZGT6amZm+zcxMvpqZGT6amZk+zcxMv5qZGT6amZm+zcxMvpqZGT6amZk+zcxMv5qZGT6amZk+zcxMvwAAAACamZk+zcxMvgAAAACamZk+zcxMvgAAAACamZm+zcxMvwAAAACamZk+zcxMvgAAAACamZm+zcxMvwAAAACamZm+zcxMvgAAAACamZm+zcxMv5qZGT6amZm+zcxMvwAAAACamZm+zcxMvgAAAACamZm+zcxMvpqZGT6amZm+zcxMv5qZGT6amZm+zcxMvwAAAACamZk+zcxMvpqZGT6amZk+zcxMvgAAAACamZk+zcxMvwAAAACamZk+zcxMv5qZGT6amZk+zcxMvpqZGT6amZk+zcxMvwAAAACamZm+zcxMv5qZGT6amZk+zcxMvwAAAACamZk+zcxMvwAAAACamZm+zcxMv5qZGT6amZm+zcxMv5qZGT6amZk+zcxMvgAAAACamZk+zcxMvpqZGT6amZm+zcxMvgAAAACamZm+zcxMvgAAAACamZk+zcxMvpqZGT6amZk+zcxMvpqZGT6amZm+zcxMPpqZGT6amZm+zcxMP5qZGT6amZm+zcxMP5qZGT6amZk+zcxMPpqZGT6amZm+zcxMP5qZGT6amZk+zcxMPpqZGT6amZk+zcxMPgAAAACamZk+zcxMPwAAAACamZk+zcxMPwAAAACamZm+zcxMPgAAAACamZk+zcxMPwAAAACamZm+zcxMPgAAAACamZm+zcxMPwAAAACamZm+zcxMPpqZGT6amZm+zcxMPgAAAACamZm+zcxMPwAAAACamZm+zcxMP5qZGT6amZm+zcxMPpqZGT6amZm+zcxMPgAAAACamZk+zcxMP5qZGT6amZk+zcxMPwAAAACamZk+zcxMPgAAAACamZk+zcxMPpqZGT6amZk+zcxMP5qZGT6amZk+zcxMPgAAAACamZm+zcxMPpqZGT6amZk+zcxMPgAAAACamZk+zcxMPgAAAACamZm+zcxMPpqZGT6amZm+zcxMPpqZGT6amZk+zcxMPwAAAACamZk+zcxMP5qZGT6amZm+zcxMPwAAAACamZm+zcxMPwAAAACamZk+zcxMP5qZGT6amZk+zcxMP5qZGT6amZm+mpmZP5qZGT6amZm+ZmbmP5qZGT6amZm+ZmbmP5qZGT6amZk+mpmZP5qZGT6amZm+ZmbmP5qZGT6amZk+mpmZP5qZGT6amZk+mpmZPwAAAACamZk+ZmbmPwAAAACamZk+ZmbmPwAAAACamZm+mpmZPwAAAACamZk+ZmbmPwAAAACamZm+mpmZPwAAAACamZm+ZmbmPwAAAACamZm+mpmZP5qZGT6amZm+mpmZPwAAAACamZm+ZmbmPwAAAACamZm+ZmbmP5qZGT6amZm+mpmZP5qZGT6amZm+mpmZPwAAAACamZk+ZmbmP5qZGT6amZk+ZmbmPwAAAACamZk+mpmZPwAAAACamZk+mpmZP5qZGT6amZk+ZmbmP5qZGT6amZk+mpmZPwAAAACamZm+mpmZP5qZGT6amZk+mpmZPwAAAACamZk+mpmZPwAAAACamZm+mpmZP5qZGT6amZm+mpmZP5qZGT6amZk+ZmbmPwAAAACamZk+ZmbmP5qZGT6amZm+ZmbmPwAAAACamZm+ZmbmPwAAAACamZk+ZmbmP5qZGT6amZk+ZmbmP5qZGT6amZm+/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/")
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cyoub"]
+size = Vector3(3.8, 0.125, 0.8)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_7v156"]
+_surfaces = [{
+"aabb": AABB(-1.8, 0, -0.3, 3.6, 0.15, 0.6),
+"format": 34359738375,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 144,
+"vertex_data": PackedByteArray("Zmbmv5qZGT6amZm+mpmZv5qZGT6amZm+mpmZv5qZGT6amZk+Zmbmv5qZGT6amZm+mpmZv5qZGT6amZk+Zmbmv5qZGT6amZk+ZmbmvwAAAACamZk+mpmZvwAAAACamZk+mpmZvwAAAACamZm+ZmbmvwAAAACamZk+mpmZvwAAAACamZm+ZmbmvwAAAACamZm+mpmZvwAAAACamZm+Zmbmv5qZGT6amZm+ZmbmvwAAAACamZm+mpmZvwAAAACamZm+mpmZv5qZGT6amZm+Zmbmv5qZGT6amZm+ZmbmvwAAAACamZk+mpmZv5qZGT6amZk+mpmZvwAAAACamZk+ZmbmvwAAAACamZk+Zmbmv5qZGT6amZk+mpmZv5qZGT6amZk+ZmbmvwAAAACamZm+Zmbmv5qZGT6amZk+ZmbmvwAAAACamZk+ZmbmvwAAAACamZm+Zmbmv5qZGT6amZm+Zmbmv5qZGT6amZk+mpmZvwAAAACamZk+mpmZv5qZGT6amZm+mpmZvwAAAACamZm+mpmZvwAAAACamZk+mpmZv5qZGT6amZk+mpmZv5qZGT6amZm+zcxMv5qZGT6amZm+zcxMvpqZGT6amZm+zcxMvpqZGT6amZk+zcxMv5qZGT6amZm+zcxMvpqZGT6amZk+zcxMv5qZGT6amZk+zcxMvwAAAACamZk+zcxMvgAAAACamZk+zcxMvgAAAACamZm+zcxMvwAAAACamZk+zcxMvgAAAACamZm+zcxMvwAAAACamZm+zcxMvgAAAACamZm+zcxMv5qZGT6amZm+zcxMvwAAAACamZm+zcxMvgAAAACamZm+zcxMvpqZGT6amZm+zcxMv5qZGT6amZm+zcxMvwAAAACamZk+zcxMvpqZGT6amZk+zcxMvgAAAACamZk+zcxMvwAAAACamZk+zcxMv5qZGT6amZk+zcxMvpqZGT6amZk+zcxMvwAAAACamZm+zcxMv5qZGT6amZk+zcxMvwAAAACamZk+zcxMvwAAAACamZm+zcxMv5qZGT6amZm+zcxMv5qZGT6amZk+zcxMvgAAAACamZk+zcxMvpqZGT6amZm+zcxMvgAAAACamZm+zcxMvgAAAACamZk+zcxMvpqZGT6amZk+zcxMvpqZGT6amZm+zcxMPpqZGT6amZm+zcxMP5qZGT6amZm+zcxMP5qZGT6amZk+zcxMPpqZGT6amZm+zcxMP5qZGT6amZk+zcxMPpqZGT6amZk+zcxMPgAAAACamZk+zcxMPwAAAACamZk+zcxMPwAAAACamZm+zcxMPgAAAACamZk+zcxMPwAAAACamZm+zcxMPgAAAACamZm+zcxMPwAAAACamZm+zcxMPpqZGT6amZm+zcxMPgAAAACamZm+zcxMPwAAAACamZm+zcxMP5qZGT6amZm+zcxMPpqZGT6amZm+zcxMPgAAAACamZk+zcxMP5qZGT6amZk+zcxMPwAAAACamZk+zcxMPgAAAACamZk+zcxMPpqZGT6amZk+zcxMP5qZGT6amZk+zcxMPgAAAACamZm+zcxMPpqZGT6amZk+zcxMPgAAAACamZk+zcxMPgAAAACamZm+zcxMPpqZGT6amZm+zcxMPpqZGT6amZk+zcxMPwAAAACamZk+zcxMP5qZGT6amZm+zcxMPwAAAACamZm+zcxMPwAAAACamZk+zcxMP5qZGT6amZk+zcxMP5qZGT6amZm+mpmZP5qZGT6amZm+ZmbmP5qZGT6amZm+ZmbmP5qZGT6amZk+mpmZP5qZGT6amZm+ZmbmP5qZGT6amZk+mpmZP5qZGT6amZk+mpmZPwAAAACamZk+ZmbmPwAAAACamZk+ZmbmPwAAAACamZm+mpmZPwAAAACamZk+ZmbmPwAAAACamZm+mpmZPwAAAACamZm+ZmbmPwAAAACamZm+mpmZP5qZGT6amZm+mpmZPwAAAACamZm+ZmbmPwAAAACamZm+ZmbmP5qZGT6amZm+mpmZP5qZGT6amZm+mpmZPwAAAACamZk+ZmbmP5qZGT6amZk+ZmbmPwAAAACamZk+mpmZPwAAAACamZk+mpmZP5qZGT6amZk+ZmbmP5qZGT6amZk+mpmZPwAAAACamZm+mpmZP5qZGT6amZk+mpmZPwAAAACamZk+mpmZPwAAAACamZm+mpmZP5qZGT6amZm+mpmZP5qZGT6amZk+ZmbmPwAAAACamZk+ZmbmP5qZGT6amZm+ZmbmPwAAAACamZm+ZmbmPwAAAACamZk+ZmbmP5qZGT6amZk+ZmbmP5qZGT6amZm+/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+//38AAAAA/7//fwAAAAD/v/9/AAAAAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/")
+}]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d1ya3"]
+size = Vector3(3.8, 0.125, 0.8)
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_21ys6"]
+panorama = ExtResource("20_lwlk1")
+
+[sub_resource type="Sky" id="Sky_sajda"]
+sky_material = SubResource("PanoramaSkyMaterial_21ys6")
+
+[sub_resource type="Environment" id="Environment_qfn1v"]
+background_mode = 2
+sky = SubResource("Sky_sajda")
+ambient_light_source = 2
+ambient_light_color = Color(0.45840502, 0.45840508, 0.45840502, 1)
+reflected_light_source = 1
+
+[sub_resource type="Environment" id="Environment_je3y3"]
+background_mode = 2
+ambient_light_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4fkr6"]
+content_margin_left = 14.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ptito"]
+content_margin_left = 14.0
+bg_color = Color(1, 1, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e4q7d"]
+content_margin_left = 14.0
+bg_color = Color(0, 1, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pxgad"]
+flip_faces = true
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iisww"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 3.0
+texture = ExtResource("32_pxgad")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_voq3s"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 3.0
+texture = ExtResource("24_f3dnf")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+draw_center = false
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e4q7d"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 3.0
+texture = ExtResource("23_j1a7l")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+draw_center = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6tnsw"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7agsn"]
+bg_color = Color(0.6784314, 0.84705883, 0.9019608, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4dffv"]
+content_margin_left = 7.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yqnrq"]
+content_margin_left = 7.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("43_ee4nh")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ktwlh"]
+content_margin_left = 7.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("44_62hqo")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_85g4r"]
+bg_color = Color(0.84705883, 0.84705883, 0.84705883, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.4509804, 0.4509804, 0.4509804, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2q8he"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6tnsw"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+texture = ExtResource("7_6ev1u")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_q7lug"]
+content_margin_left = 3.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 2.0
+texture = ExtResource("24_f3dnf")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+draw_center = false
+
+[node name="Application" type="Control" unique_id=399819866 node_paths=PackedStringArray("CurrentWorkspace", "SelectedInstance")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5soxs")
+CurrentWorkspace = NodePath("MainFrame/iFrame/PZLApp/3DContainer/3DView/Level")
+SelectedInstance = NodePath("MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part")
+metadata/_edit_lock_ = true
+
+[node name="MainFrame" type="NinePatchRect" parent="." unique_id=650179763]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = 15.0
+offset_right = -15.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_5u8cx")
+region_rect = Rect2(0, 0, 20, 20)
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="HomeButton" type="TextureButton" parent="MainFrame" unique_id=1099538163]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -101.0
+offset_top = 15.0
+offset_right = -31.0
+offset_bottom = 28.0
+grow_horizontal = 0
+tooltip_text = "Home"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("3_ltm44")
+texture_hover = ExtResource("4_d7omm")
+
+[node name="FullScreenButton" type="TextureButton" parent="MainFrame" unique_id=273148796]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -31.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = 31.0
+grow_horizontal = 0
+tooltip_text = "Full Screen"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("5_y1ftc")
+texture_hover = ExtResource("6_eurom")
+
+[node name="iFrame" type="NinePatchRect" parent="MainFrame" unique_id=1698522740]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = -134.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_6ev1u")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="PZLApp" type="ColorRect" parent="MainFrame/iFrame" unique_id=1147833720]
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="3DContainer" type="SubViewportContainer" parent="MainFrame/iFrame/PZLApp" unique_id=905286563]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -55.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+
+[node name="SoundService" type="AudioStreamPlayer" parent="MainFrame/iFrame/PZLApp/3DContainer" unique_id=768826100]
+stream = ExtResource("21_qgpde")
+
+[node name="3DView" type="SubViewport" parent="MainFrame/iFrame/PZLApp/3DContainer" unique_id=393356620]
+handle_input_locally = false
+scaling_3d_mode = 5
+positional_shadow_atlas_quad_0 = 0
+positional_shadow_atlas_quad_1 = 0
+positional_shadow_atlas_quad_2 = 0
+positional_shadow_atlas_quad_3 = 0
+oversampling = false
+size = Vector2i(840, 651)
+render_target_update_mode = 4
+
+[node name="Level" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView" unique_id=1705342925 node_paths=PackedStringArray("CurrentCamera")]
+script = ExtResource("8_1s0je")
+CurrentCamera = NodePath("Camera")
+
+[node name="Model" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level" unique_id=1396765112]
+script = ExtResource("9_qdrhl")
+
+[node name="Part" type="RigidBody3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model" unique_id=83264184]
+can_sleep = false
+freeze = true
+script = ExtResource("10_7v156")
+Color3 = Color(0, 0.6022539, 0.30612665, 1)
+Offset = Vector3(0, 5, 0)
+Shape = 2
+Size = Vector3(4, 4, 4)
+
+[node name="Card" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=374818143]
+script = ExtResource("11_aawkr")
+
+[node name="Row0" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/Card" unique_id=1329492057]
+script = ExtResource("12_iisww")
+
+[node name="OnTouch" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=73807231]
+script = ExtResource("13_pxgad")
+
+[node name="BlockMesh" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=1248443282]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 0, 0, 1)
+mesh = SubResource("BoxMesh_kl7dr")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="BlockCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=1021760652]
+shape = SubResource("BoxShape3D_pmhfd")
+
+[node name="BallMesh" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=694439372]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0, 1, 0, 1)
+mesh = ExtResource("15_8mjrm")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="BallCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=70596983]
+shape = SubResource("SphereShape3D_y1ftc")
+
+[node name="CylinderMesh" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=1082453153]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0, 0, 1, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Spokes_r" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/CylinderMesh" unique_id=674492926]
+transform = Transform3D(0.7, 2.67496e-15, 1.6703745e-22, 0, -3.059797e-08, 1, 2.67496e-15, -0.7, -4.371139e-08, 0, 0.51, 0)
+
+[node name="Spoke_y" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/CylinderMesh/Spokes_r" unique_id=2019550330]
+transform = Transform3D(0.3, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_l8t4q")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="Spoke_z" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/CylinderMesh/Spokes_r" unique_id=374487275]
+transform = Transform3D(-1.3113417e-08, 1, 8.7422784e-08, -0.3, -4.371139e-08, -8.881784e-15, -1.5181239e-15, -8.7422784e-08, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_wlxet")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="Spokes_l" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/CylinderMesh" unique_id=561131798]
+transform = Transform3D(-0.6999999, -6.119595e-08, 8.742276e-08, -6.119594e-08, 3.0597956e-08, -0.99999994, 6.119595e-08, -0.6999999, -4.371138e-08, 0, -0.51, 0)
+
+[node name="Spoke_y" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/CylinderMesh/Spokes_l" unique_id=951341589]
+transform = Transform3D(0.3, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_l8t4q")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="Spoke_z" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/CylinderMesh/Spokes_l" unique_id=790146891]
+transform = Transform3D(-1.3113417e-08, 1, 8.7422784e-08, -0.3, -4.371139e-08, -8.881784e-15, -1.5181239e-15, -8.7422784e-08, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_wlxet")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="NameTag" type="Label3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=510676886]
+pixel_size = 0.002
+billboard = 1
+double_sided = false
+no_depth_test = true
+fixed_size = true
+modulate = Color(1, 1, 0, 1)
+text = "Part"
+font = ExtResource("17_b7f2g")
+font_size = 30
+outline_size = 6
+
+[node name="TopSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=2133362909]
+script = ExtResource("18_rmy4t")
+SurfaceType = 1
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/TopSurface" unique_id=1971209177]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_y1ftc")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 4
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/TopSurface" unique_id=818664974]
+shape = SubResource("BoxShape3D_tyigw")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/TopSurface" unique_id=1250166928]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/TopSurface/HingeAdorn" unique_id=1366541704]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/TopSurface" unique_id=1274106531]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="BottomSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=1584562748]
+transform = Transform3D(-1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+SurfaceType = 2
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BottomSurface" unique_id=687023874]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_eurom")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 4
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BottomSurface" unique_id=654415324]
+shape = SubResource("BoxShape3D_m51kl")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BottomSurface" unique_id=514416052]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BottomSurface/HingeAdorn" unique_id=1639235886]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BottomSurface" unique_id=1061192273]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="BackSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=60571370]
+transform = Transform3D(-1, 0, 8.742278e-08, 8.742278e-08, -4.371139e-08, 1, 3.821371e-15, 1, 4.371139e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BackSurface" unique_id=1177926972]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_6ev1u")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BackSurface" unique_id=1958611808]
+shape = SubResource("BoxShape3D_00wwt")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BackSurface" unique_id=61428883]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BackSurface/HingeAdorn" unique_id=1462624132]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/BackSurface" unique_id=1107110031]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="FrontSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=1888927460]
+transform = Transform3D(1, -8.742278e-08, -8.7422784e-08, 8.742278e-08, -4.371139e-08, 1, -8.7422784e-08, -1, -4.371138e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+SurfaceType = 3
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/FrontSurface" unique_id=894821692]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_1s0je")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/FrontSurface" unique_id=2062792706]
+shape = SubResource("BoxShape3D_an2of")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/FrontSurface" unique_id=385936983]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/FrontSurface/HingeAdorn" unique_id=1376299682]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/FrontSurface" unique_id=919539100]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="RightSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=671709008]
+transform = Transform3D(4.3711392e-08, 1, 4.3711385e-08, 8.742278e-08, -4.371139e-08, 1, 1, -4.371139e-08, -8.742278e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/RightSurface" unique_id=1661889770]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_qdrhl")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_x = 4
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/RightSurface" unique_id=1996299308]
+shape = SubResource("BoxShape3D_cyoub")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/RightSurface" unique_id=1031614183]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/RightSurface/HingeAdorn" unique_id=1692134782]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/RightSurface" unique_id=1977445958]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="LeftSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part" unique_id=89795972]
+transform = Transform3D(-1.3113417e-07, -1, -4.3711378e-08, 8.742278e-08, -4.371139e-08, 1, -1, 1.3113416e-07, 8.7422784e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/LeftSurface" unique_id=2031323248]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_7v156")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_x = 4
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/LeftSurface" unique_id=179917811]
+shape = SubResource("BoxShape3D_d1ya3")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/LeftSurface" unique_id=1906950287]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/LeftSurface/HingeAdorn" unique_id=1046606254]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part/LeftSurface" unique_id=937306903]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="Part3" type="RigidBody3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model" unique_id=1782367400]
+can_sleep = false
+freeze = true
+script = ExtResource("10_7v156")
+Offset = Vector3(0, 10, 0)
+Size = Vector3(2, 1, 4)
+
+[node name="Card" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=1145071730]
+script = ExtResource("11_aawkr")
+
+[node name="Row0" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/Card" unique_id=2032436261]
+script = ExtResource("12_iisww")
+
+[node name="OnTouch" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=744660284]
+script = ExtResource("13_pxgad")
+
+[node name="BlockMesh" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=1860114562]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 0, 0, 1)
+mesh = SubResource("BoxMesh_kl7dr")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="BlockCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=584494782]
+shape = SubResource("BoxShape3D_pmhfd")
+
+[node name="BallMesh" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=1594865486]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0, 1, 0, 1)
+mesh = ExtResource("15_8mjrm")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="BallCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=1446027895]
+shape = SubResource("SphereShape3D_y1ftc")
+
+[node name="CylinderMesh" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=466702681]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0, 0, 1, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Spokes_r" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/CylinderMesh" unique_id=558818640]
+transform = Transform3D(0.7, 2.67496e-15, 1.6703745e-22, 0, -3.059797e-08, 1, 2.67496e-15, -0.7, -4.371139e-08, 0, 0.51, 0)
+
+[node name="Spoke_y" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/CylinderMesh/Spokes_r" unique_id=1252531173]
+transform = Transform3D(0.3, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_l8t4q")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="Spoke_z" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/CylinderMesh/Spokes_r" unique_id=496250257]
+transform = Transform3D(-1.3113417e-08, 1, 8.7422784e-08, -0.3, -4.371139e-08, -8.881784e-15, -1.5181239e-15, -8.7422784e-08, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_wlxet")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="Spokes_l" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/CylinderMesh" unique_id=2110573802]
+transform = Transform3D(-0.6999999, -6.119595e-08, 8.742276e-08, -6.119594e-08, 3.0597956e-08, -0.99999994, 6.119595e-08, -0.6999999, -4.371138e-08, 0, -0.51, 0)
+
+[node name="Spoke_y" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/CylinderMesh/Spokes_l" unique_id=1074142634]
+transform = Transform3D(0.3, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_l8t4q")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="Spoke_z" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/CylinderMesh/Spokes_l" unique_id=1603671319]
+transform = Transform3D(-1.3113417e-08, 1, 8.7422784e-08, -0.3, -4.371139e-08, -8.881784e-15, -1.5181239e-15, -8.7422784e-08, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_wlxet")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="NameTag" type="Label3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=1445681747]
+pixel_size = 0.002
+billboard = 1
+double_sided = false
+no_depth_test = true
+fixed_size = true
+modulate = Color(1, 1, 0, 1)
+text = "Part"
+font = ExtResource("17_b7f2g")
+font_size = 30
+outline_size = 6
+
+[node name="TopSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=894209341]
+script = ExtResource("18_rmy4t")
+SurfaceType = 1
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/TopSurface" unique_id=1907157296]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_y1ftc")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 4
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/TopSurface" unique_id=120066008]
+shape = SubResource("BoxShape3D_tyigw")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/TopSurface" unique_id=529863092]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/TopSurface/HingeAdorn" unique_id=1556239752]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/TopSurface" unique_id=2005851342]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="BottomSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=83280638]
+transform = Transform3D(-1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+SurfaceType = 2
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BottomSurface" unique_id=1610368417]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_eurom")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 4
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BottomSurface" unique_id=1420085539]
+shape = SubResource("BoxShape3D_m51kl")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BottomSurface" unique_id=1724584663]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BottomSurface/HingeAdorn" unique_id=1187773797]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BottomSurface" unique_id=1587772818]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="BackSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=1078964245]
+transform = Transform3D(-1, 0, 8.742278e-08, 8.742278e-08, -4.371139e-08, 1, 3.821371e-15, 1, 4.371139e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BackSurface" unique_id=1867883081]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_6ev1u")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BackSurface" unique_id=1502049539]
+shape = SubResource("BoxShape3D_00wwt")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BackSurface" unique_id=373370119]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BackSurface/HingeAdorn" unique_id=2062698618]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/BackSurface" unique_id=590806048]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="FrontSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=1443238385]
+transform = Transform3D(1, -8.742278e-08, -8.7422784e-08, 8.742278e-08, -4.371139e-08, 1, -8.7422784e-08, -1, -4.371138e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+SurfaceType = 3
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/FrontSurface" unique_id=152357537]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_1s0je")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/FrontSurface" unique_id=826796428]
+shape = SubResource("BoxShape3D_an2of")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/FrontSurface" unique_id=252873384]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/FrontSurface/HingeAdorn" unique_id=1167920186]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/FrontSurface" unique_id=135733232]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="RightSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=781262263]
+transform = Transform3D(4.3711392e-08, 1, 4.3711385e-08, 8.742278e-08, -4.371139e-08, 1, 1, -4.371139e-08, -8.742278e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/RightSurface" unique_id=716745499]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_qdrhl")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_x = 4
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/RightSurface" unique_id=1931115848]
+shape = SubResource("BoxShape3D_cyoub")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/RightSurface" unique_id=791371883]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/RightSurface/HingeAdorn" unique_id=1907678024]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/RightSurface" unique_id=1946026803]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="LeftSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3" unique_id=1088969245]
+transform = Transform3D(-1.3113417e-07, -1, -4.3711378e-08, 8.742278e-08, -4.371139e-08, 1, -1, 1.3113416e-07, 8.7422784e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/LeftSurface" unique_id=1298903693]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_7v156")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_x = 4
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/LeftSurface" unique_id=1466034280]
+shape = SubResource("BoxShape3D_d1ya3")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/LeftSurface" unique_id=379528610]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/LeftSurface/HingeAdorn" unique_id=879175531]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part3/LeftSurface" unique_id=2037984859]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="Part2" type="RigidBody3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model" unique_id=418251790]
+can_sleep = false
+freeze = true
+script = ExtResource("10_7v156")
+Color3 = Color(0, 0.60223943, 0.3063636, 1)
+Anchored = true
+Size = Vector3(100, 1, 100)
+
+[node name="Card" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=1895431149]
+script = ExtResource("11_aawkr")
+
+[node name="Row0" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/Card" unique_id=1771743289]
+script = ExtResource("12_iisww")
+
+[node name="OnTouch" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=1097646707]
+script = ExtResource("13_pxgad")
+
+[node name="BlockMesh" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=324892002]
+transform = Transform3D(2, 0, 0, 0, 1, 0, 0, 0, 4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 0, 0, 1)
+mesh = SubResource("BoxMesh_kl7dr")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="BlockCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=1959025235]
+shape = SubResource("BoxShape3D_pmhfd")
+
+[node name="BallMesh" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=597420239]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0, 1, 0, 1)
+mesh = ExtResource("15_8mjrm")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="BallCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=695298698]
+shape = SubResource("SphereShape3D_y1ftc")
+
+[node name="CylinderMesh" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=627093448]
+transform = Transform3D(-4.371139e-08, 1, 4.371139e-08, 0, -4.371139e-08, 1, 1, 4.371139e-08, 1.9106855e-15, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0, 0, 1, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Spokes_r" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/CylinderMesh" unique_id=936007591]
+transform = Transform3D(0.7, 2.67496e-15, 1.6703745e-22, 0, -3.059797e-08, 1, 2.67496e-15, -0.7, -4.371139e-08, 0, 0.51, 0)
+
+[node name="Spoke_y" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/CylinderMesh/Spokes_r" unique_id=345628771]
+transform = Transform3D(0.3, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_l8t4q")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="Spoke_z" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/CylinderMesh/Spokes_r" unique_id=42236280]
+transform = Transform3D(-1.3113417e-08, 1, 8.7422784e-08, -0.3, -4.371139e-08, -8.881784e-15, -1.5181239e-15, -8.7422784e-08, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_wlxet")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="Spokes_l" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/CylinderMesh" unique_id=1340495287]
+transform = Transform3D(-0.6999999, -6.119595e-08, 8.742276e-08, -6.119594e-08, 3.0597956e-08, -0.99999994, 6.119595e-08, -0.6999999, -4.371138e-08, 0, -0.51, 0)
+
+[node name="Spoke_y" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/CylinderMesh/Spokes_l" unique_id=73382343]
+transform = Transform3D(0.3, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_l8t4q")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="Spoke_z" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/CylinderMesh/Spokes_l" unique_id=78142744]
+transform = Transform3D(-1.3113417e-08, 1, 8.7422784e-08, -0.3, -4.371139e-08, -8.881784e-15, -1.5181239e-15, -8.7422784e-08, 1, 0, 0, 0)
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("QuadMesh_wlxet")
+surface_material_override/0 = SubResource("ShaderMaterial_3ad6i")
+
+[node name="NameTag" type="Label3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=183440388]
+pixel_size = 0.002
+billboard = 1
+double_sided = false
+no_depth_test = true
+fixed_size = true
+modulate = Color(1, 1, 0, 1)
+text = "Part"
+font = ExtResource("17_b7f2g")
+font_size = 30
+outline_size = 6
+
+[node name="TopSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=962468943]
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/TopSurface" unique_id=1341861425]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_y1ftc")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 4
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/TopSurface" unique_id=405167512]
+shape = SubResource("BoxShape3D_tyigw")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/TopSurface" unique_id=19355356]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/TopSurface/HingeAdorn" unique_id=378236779]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/TopSurface" unique_id=1159397151]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="BottomSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=725854008]
+transform = Transform3D(-1, -8.742278e-08, 0, 8.742278e-08, -1, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BottomSurface" unique_id=557178553]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_eurom")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 4
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BottomSurface" unique_id=1112906313]
+shape = SubResource("BoxShape3D_m51kl")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BottomSurface" unique_id=2076934968]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BottomSurface/HingeAdorn" unique_id=751286763]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BottomSurface" unique_id=1936790906]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="BackSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=2100843977]
+transform = Transform3D(-1, 0, 8.742278e-08, 8.742278e-08, -4.371139e-08, 1, 3.821371e-15, 1, 4.371139e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BackSurface" unique_id=450331215]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_6ev1u")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BackSurface" unique_id=469091973]
+shape = SubResource("BoxShape3D_00wwt")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BackSurface" unique_id=670224143]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BackSurface/HingeAdorn" unique_id=1401766161]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/BackSurface" unique_id=164619427]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="FrontSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=191610508]
+transform = Transform3D(1, -8.742278e-08, -8.7422784e-08, 8.742278e-08, -4.371139e-08, 1, -8.7422784e-08, -1, -4.371138e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/FrontSurface" unique_id=1526724577]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_1s0je")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/FrontSurface" unique_id=615447407]
+shape = SubResource("BoxShape3D_an2of")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/FrontSurface" unique_id=166732064]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/FrontSurface/HingeAdorn" unique_id=794385688]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/FrontSurface" unique_id=270553198]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="RightSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=1415401711]
+transform = Transform3D(4.3711392e-08, 1, 4.3711385e-08, 8.742278e-08, -4.371139e-08, 1, 1, -4.371139e-08, -8.742278e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/RightSurface" unique_id=600960681]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_qdrhl")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_x = 4
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/RightSurface" unique_id=293273786]
+shape = SubResource("BoxShape3D_cyoub")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/RightSurface" unique_id=2042441491]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/RightSurface/HingeAdorn" unique_id=630478763]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/RightSurface" unique_id=257624161]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="LeftSurface" type="Area3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2" unique_id=1035303232]
+transform = Transform3D(-1.3113417e-07, -1, -4.3711378e-08, 8.742278e-08, -4.371139e-08, 1, -1, 1.3113416e-07, 8.7422784e-08, 0, 0, 0)
+script = ExtResource("18_rmy4t")
+
+[node name="StudsAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/LeftSurface" unique_id=2032567550]
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.4117647, 0.68235296, 0.44313726, 1)
+mesh = SubResource("ArrayMesh_7v156")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+script = ExtResource("19_rcj02")
+count_x = 4
+count_z = 1
+stud_width = 0.6
+
+[node name="SurfaceCollider" type="CollisionShape3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/LeftSurface" unique_id=1227532123]
+shape = SubResource("BoxShape3D_d1ya3")
+
+[node name="HingeAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/LeftSurface" unique_id=2125935206]
+transform = Transform3D(0.4, 0, 0, 0, 1, 0, 0, 0, 0.4, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(1, 1, 0, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="MotorAdorn" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/LeftSurface/HingeAdorn" unique_id=958153914]
+transform = Transform3D(2, 0, 0, 0, 0.25, 0, 0, 0, 2, 0, 0, 0)
+cast_shadow = 0
+instance_shader_parameters/albedo = Color(0.5019608, 0.5019608, 0.5019608, 1)
+mesh = SubResource("CylinderMesh_85g4r")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="Pivot" type="Generic6DOFJoint3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Model/Part2/LeftSurface" unique_id=316250463]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
+exclude_nodes_from_collision = false
+
+[node name="Camera" type="Camera3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level" unique_id=895847820]
+transform = Transform3D(0.7071068, -0.5, 0.5, 0, 0.7071068, 0.70710677, -0.7071068, -0.5, 0.5, 12, 17, 12)
+environment = SubResource("Environment_qfn1v")
+current = true
+fov = 70.0
+script = ExtResource("21_5u8cx")
+Offset = Vector3(12, 17, 12)
+Rotation = Vector3(-45, 45, 0)
+
+[node name="Hopper" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level" unique_id=365146511]
+
+[node name="HopperBin" type="Node3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/Level/Hopper" unique_id=2064354610]
+script = ExtResource("22_ltm44")
+
+[node name="TheSky" type="WorldEnvironment" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView" unique_id=2012549451]
+environment = SubResource("Environment_je3y3")
+
+[node name="TopAmbient" type="DirectionalLight3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/TheSky" unique_id=2132481153]
+transform = Transform3D(-0.7071067, -0.49999994, 0.49999994, 0, 0.7071067, 0.7071067, -0.7071067, 0.49999994, -0.49999994, 0, 0, 0)
+
+[node name="BottomAmbient" type="DirectionalLight3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/TheSky" unique_id=386668047]
+transform = Transform3D(-0.7071067, 0.4999999, -0.4999999, 0, -0.7071067, -0.7071067, -0.7071067, -0.4999999, 0.4999999, 0, 0, 0)
+
+[node name="GuiRoot" type="Control" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView" unique_id=227764278]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Message" type="ColorRect" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot" unique_id=1568342262]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6, 0.6, 0.6, 0.6)
+
+[node name="MessageLabel" type="Label" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot/Message" unique_id=773735136]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -50.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -4
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("17_b7f2g")
+theme_override_font_sizes/font_size = 35
+text = "Dialog Text"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScoreHud" type="Label" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot" unique_id=232658705]
+self_modulate = Color(0.5058824, 0.77254903, 0.09019608, 1)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -136.0
+offset_top = 24.0
+offset_bottom = 162.0
+grow_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -4
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("17_b7f2g")
+theme_override_font_sizes/font_size = 35
+text = "Timer:
+Score:"
+
+[node name="InfoHud" type="Label" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot" unique_id=722759508]
+layout_mode = 1
+offset_top = 24.0
+offset_right = 520.0
+offset_bottom = 224.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -4
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("17_b7f2g")
+theme_override_font_sizes/font_size = 35
+text = "Title
+Game Description.
+FPS: 30"
+
+[node name="ToolBar" type="HBoxContainer" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot" unique_id=939871187]
+layout_mode = 1
+offset_right = 720.0
+offset_bottom = 24.0
+theme_override_constants/separation = 0
+
+[node name="ToolBarButton" type="MenuButton" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot/ToolBar" unique_id=8259488]
+custom_minimum_size = Vector2(120, 24)
+custom_maximum_size = Vector2(120, 24)
+propagate_maximum_size = true
+layout_mode = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_constants/line_spacing = -4
+theme_override_fonts/font = ExtResource("17_b7f2g")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4fkr6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ptito")
+theme_override_styles/hover = SubResource("StyleBoxFlat_e4q7d")
+text = "File"
+alignment = 0
+item_count = 10
+popup/item_0/text = "New"
+popup/item_0/id = 0
+popup/item_1/text = "Open..."
+popup/item_1/id = 1
+popup/item_2/text = "Close"
+popup/item_2/id = 2
+popup/item_3/id = 3
+popup/item_3/separator = true
+popup/item_4/text = "Save"
+popup/item_4/id = 4
+popup/item_5/text = "Save As..."
+popup/item_5/id = 5
+popup/item_6/text = "Publish to Internet..."
+popup/item_6/id = 6
+popup/item_7/id = 7
+popup/item_7/separator = true
+popup/item_8/text = "Save Selection as Model..."
+popup/item_8/id = 8
+popup/item_9/text = "Publish Selection to Internet..."
+popup/item_9/id = 9
+
+[node name="ToolBarButton2" type="MenuButton" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot/ToolBar" unique_id=1328242634]
+custom_minimum_size = Vector2(120, 24)
+custom_maximum_size = Vector2(120, 24)
+propagate_maximum_size = true
+layout_mode = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_constants/line_spacing = -4
+theme_override_fonts/font = ExtResource("17_b7f2g")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4fkr6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ptito")
+theme_override_styles/hover = SubResource("StyleBoxFlat_e4q7d")
+text = "Edit"
+alignment = 0
+item_count = 6
+popup/item_0/text = "Clear"
+popup/item_0/id = 0
+popup/item_1/text = "Select All"
+popup/item_1/id = 1
+popup/item_2/text = "Duplicate"
+popup/item_2/id = 2
+popup/item_3/id = 3
+popup/item_3/separator = true
+popup/item_4/text = "Lock"
+popup/item_4/id = 4
+popup/item_5/text = "Unlock All"
+popup/item_5/id = 5
+
+[node name="ToolBarButton3" type="MenuButton" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot/ToolBar" unique_id=877073894]
+custom_minimum_size = Vector2(120, 24)
+custom_maximum_size = Vector2(120, 24)
+propagate_maximum_size = true
+layout_mode = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_constants/line_spacing = -4
+theme_override_fonts/font = ExtResource("17_b7f2g")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4fkr6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ptito")
+theme_override_styles/hover = SubResource("StyleBoxFlat_e4q7d")
+text = "View"
+alignment = 0
+item_count = 5
+popup/item_0/text = "Tools Panel"
+popup/item_0/id = 0
+popup/item_1/id = 1
+popup/item_1/separator = true
+popup/item_2/text = "Game Layout"
+popup/item_2/id = 2
+popup/item_3/text = "Full Screen"
+popup/item_3/id = 3
+popup/item_4/text = "Image Server Model View"
+popup/item_4/id = 4
+
+[node name="ToolBarButton4" type="MenuButton" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot/ToolBar" unique_id=1368057622]
+custom_minimum_size = Vector2(120, 24)
+custom_maximum_size = Vector2(120, 24)
+propagate_maximum_size = true
+layout_mode = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_constants/line_spacing = -4
+theme_override_fonts/font = ExtResource("17_b7f2g")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4fkr6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ptito")
+theme_override_styles/hover = SubResource("StyleBoxFlat_e4q7d")
+text = "Insert"
+alignment = 0
+item_count = 2
+popup/item_0/text = "Model..."
+popup/item_0/id = 0
+popup/item_1/text = "ClassName..."
+popup/item_1/id = 1
+
+[node name="ToolBarButton5" type="MenuButton" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot/ToolBar" unique_id=2063238660]
+custom_minimum_size = Vector2(120, 24)
+custom_maximum_size = Vector2(120, 24)
+propagate_maximum_size = true
+layout_mode = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_constants/line_spacing = -4
+theme_override_fonts/font = ExtResource("17_b7f2g")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4fkr6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ptito")
+theme_override_styles/hover = SubResource("StyleBoxFlat_e4q7d")
+text = "Format"
+alignment = 0
+item_count = 14
+popup/item_0/text = "Properties"
+popup/item_0/id = 0
+popup/item_1/id = 1
+popup/item_1/separator = true
+popup/item_2/text = "Rotate"
+popup/item_2/id = 2
+popup/item_3/text = "Tilt"
+popup/item_3/id = 3
+popup/item_4/id = 4
+popup/item_4/separator = true
+popup/item_5/text = "Focus Camera"
+popup/item_5/id = 5
+popup/item_6/text = "Add to Hopper"
+popup/item_6/id = 6
+popup/item_7/id = 7
+popup/item_7/separator = true
+popup/item_8/text = "Group"
+popup/item_8/id = 8
+popup/item_9/text = "UnGroup"
+popup/item_9/id = 9
+popup/item_10/id = 10
+popup/item_10/separator = true
+popup/item_11/text = "Sit"
+popup/item_11/id = 11
+popup/item_12/text = "Stand"
+popup/item_12/id = 12
+popup/item_13/text = "Climb"
+popup/item_13/id = 13
+
+[node name="ToolBarButton6" type="MenuButton" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView/GuiRoot/ToolBar" unique_id=1789801800]
+custom_minimum_size = Vector2(120, 24)
+custom_maximum_size = Vector2(120, 24)
+propagate_maximum_size = true
+layout_mode = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_constants/line_spacing = -4
+theme_override_fonts/font = ExtResource("17_b7f2g")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4fkr6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ptito")
+theme_override_styles/hover = SubResource("StyleBoxFlat_e4q7d")
+text = "Run"
+alignment = 0
+item_count = 3
+popup/item_0/text = "Run"
+popup/item_0/id = 0
+popup/item_1/text = "Pause"
+popup/item_1/id = 1
+popup/item_2/text = "Reset"
+popup/item_2/id = 2
+
+[node name="SelectBox" type="MeshInstance3D" parent="MainFrame/iFrame/PZLApp/3DContainer/3DView" unique_id=1474525189]
+transform = Transform3D(4.05, 0, 0, 0, 4.05, 0, 0, 0, 4.05, 0, 0, 0)
+visible = false
+instance_shader_parameters/albedo = Color(0, 0.4627451, 1, 1)
+mesh = SubResource("BoxMesh_pxgad")
+surface_material_override/0 = SubResource("ShaderMaterial_7ln74")
+
+[node name="ToolPanel" type="ColorRect" parent="MainFrame/iFrame/PZLApp" unique_id=992693568]
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -55.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.6901961, 0.76862746, 0.87058824, 1)
+script = ExtResource("25_qdrhl")
+
+[node name="ModelPanel" type="ColorRect" parent="MainFrame/iFrame/PZLApp/ToolPanel" unique_id=1435698]
+self_modulate = Color(1, 1, 1, 0)
+propagate_maximum_size = true
+layout_mode = 1
+offset_right = 840.0
+offset_bottom = 55.0
+script = ExtResource("26_7v156")
+
+[node name="Paging_Bck" type="TextureButton" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel" unique_id=2068887257]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 11.0
+offset_right = 38.0
+offset_bottom = 47.0
+tooltip_text = "Back"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("26_aawkr")
+
+[node name="Paging_Fwd" type="TextureButton" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel" unique_id=1316267356]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 11.0
+offset_right = 174.0
+offset_bottom = 47.0
+tooltip_text = "Next"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("28_iisww")
+
+[node name="CategoryDropDown" type="OptionButton" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel" unique_id=1827659982]
+custom_minimum_size = Vector2(92, 20)
+custom_maximum_size = Vector2(92, 20)
+layout_mode = 0
+offset_left = 42.0
+offset_top = 9.0
+offset_right = 134.0
+offset_bottom = 29.0
+theme = ExtResource("86_y1ftc")
+text_overrun_behavior = 1
+selected = 0
+fit_to_longest_item = false
+item_count = 8
+popup/item_0/text = "Blocks"
+popup/item_0/id = 0
+popup/item_1/text = "Robots"
+popup/item_1/id = 1
+popup/item_2/text = "Chassis"
+popup/item_2/id = 2
+popup/item_3/text = "Roads"
+popup/item_3/id = 3
+popup/item_4/text = "Game Objects"
+popup/item_4/id = 4
+popup/item_5/text = "Hazards"
+popup/item_5/id = 5
+popup/item_6/text = "Motors"
+popup/item_6/id = 6
+popup/item_7/text = "Props"
+popup/item_7/id = 7
+
+[node name="ModelList" type="HBoxContainer" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel" unique_id=1846497243]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 184.0
+offset_top = 7.0
+offset_right = -103.0
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 12
+
+[node name="ToolboxItem" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=1228595803]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem" unique_id=1906791550]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="ToolboxItem2" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=2090660235]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem2" unique_id=2144936085]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="ToolboxItem3" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=977629451]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem3" unique_id=584508732]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="ToolboxItem4" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=1364067197]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem4" unique_id=1480953340]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="ToolboxItem5" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=123186021]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem5" unique_id=897325293]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="ToolboxItem6" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=1411952899]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem6" unique_id=1728150454]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="ToolboxItem7" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=1169940966]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem7" unique_id=1778844425]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="ToolboxItem8" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=1533998815]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem8" unique_id=1878070127]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="ToolboxItem9" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=1192017646]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem9" unique_id=111546074]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="ToolboxItem10" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList" unique_id=963407768]
+custom_minimum_size = Vector2(40, 40)
+custom_maximum_size = Vector2(40, 40)
+layout_mode = 2
+tooltip_text = "ModelName"
+mouse_default_cursor_shape = 2
+theme = ExtResource("3_jsnwm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_iisww")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+
+[node name="Thumbnail" type="TextureRect" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel/ModelList/ToolboxItem10" unique_id=1590760592]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("32_jsnwm")
+
+[node name="LinkButton" type="LinkButton" parent="MainFrame/iFrame/PZLApp/ToolPanel/ModelPanel" unique_id=449221751]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 31.0
+offset_right = 128.0
+offset_bottom = 49.0
+theme_override_colors/font_color = Color(0, 0, 0.8745098, 1)
+theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0.9490196, 1)
+theme_override_constants/underline_spacing = 1
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+text = "All Models..."
+uri = "https://example.com"
+
+[node name="SurfacePanel" type="HBoxContainer" parent="MainFrame/iFrame/PZLApp/ToolPanel" unique_id=418934295]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+script = ExtResource("26_7v156")
+ItemID = 1
+
+[node name="ColorPanel" type="HBoxContainer" parent="MainFrame/iFrame/PZLApp/ToolPanel" unique_id=929568543]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+script = ExtResource("26_7v156")
+ItemID = 2
+
+[node name="HopperPanel" type="HBoxContainer" parent="MainFrame/iFrame/PZLApp/ToolPanel" unique_id=1134195341]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+script = ExtResource("26_7v156")
+ItemID = 3
+
+[node name="ToolButton" type="Button" parent="MainFrame/iFrame/PZLApp/ToolPanel/HopperPanel" unique_id=596212291]
+custom_minimum_size = Vector2(126, 49)
+custom_maximum_size = Vector2(126, 49)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+text = "Tool Button"
+
+[node name="WorldWideWeb" type="ColorRect" parent="MainFrame/iFrame" unique_id=1644381609]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="MainFrame/iFrame/WorldWideWeb" unique_id=1415445274]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 41.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 40
+text = "Puzzls Homepage"
+horizontal_alignment = 1
+
+[node name="LevelPanel" type="ColorRect" parent="MainFrame" unique_id=1663183921]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -122.0
+offset_top = 46.0
+offset_right = -10.0
+offset_bottom = 704.0
+grow_horizontal = 0
+color = Color(1, 1, 1, 0)
+
+[node name="EditPanel" type="ColorRect" parent="MainFrame/LevelPanel" unique_id=691414649]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -56.0
+offset_top = 152.0
+offset_right = 56.0
+offset_bottom = 456.0
+grow_horizontal = 2
+color = Color(1, 1, 1, 0)
+
+[node name="LockButton" type="TextureButton" parent="MainFrame/LevelPanel/EditPanel" unique_id=1165694411]
+layout_mode = 0
+offset_left = 40.0
+offset_top = -57.0
+offset_right = 69.0
+offset_bottom = -26.0
+tooltip_text = "Lock"
+theme = ExtResource("3_jsnwm")
+toggle_mode = true
+texture_normal = ExtResource("25_nay7r")
+texture_pressed = ExtResource("26_vft0q")
+texture_disabled = ExtResource("74_jqaru")
+stretch_mode = 3
+
+[node name="ZoomInButton" type="TextureButton" parent="MainFrame/LevelPanel/EditPanel" unique_id=527027578]
+layout_mode = 1
+offset_left = 9.0
+offset_top = 64.0
+offset_right = 26.0
+offset_bottom = 81.0
+tooltip_text = "Zoom In (I key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("27_cwmvy")
+texture_pressed = ExtResource("28_jjqsx")
+texture_hover = ExtResource("29_gcidu")
+
+[node name="ZoomOutButton" type="TextureButton" parent="MainFrame/LevelPanel/EditPanel" unique_id=2036458186]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -26.0
+offset_top = 64.0
+offset_right = -9.0
+offset_bottom = 81.0
+grow_horizontal = 0
+tooltip_text = "Zoom Out (O key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("30_aa5ry")
+texture_pressed = ExtResource("31_04u7v")
+texture_hover = ExtResource("32_6wdt6")
+
+[node name="CameraDownButton" type="TextureButton" parent="MainFrame/LevelPanel/EditPanel" unique_id=1860266592]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -11.5
+offset_top = 121.0
+offset_right = 11.5
+offset_bottom = 143.0
+grow_horizontal = 2
+tooltip_text = "Tilt Down (D key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("33_iru3y")
+texture_hover = ExtResource("34_k3m7s")
+
+[node name="CameraStandButton" type="TextureButton" parent="MainFrame/LevelPanel/EditPanel" unique_id=723999488]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -11.0
+offset_top = 89.0
+offset_right = 14.0
+offset_bottom = 114.0
+grow_horizontal = 2
+tooltip_text = "Focus"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("35_igrmp")
+texture_disabled = ExtResource("36_mfiv6")
+
+[node name="CameraUpButton" type="TextureButton" parent="MainFrame/LevelPanel/EditPanel" unique_id=1946632839]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -11.5
+offset_top = 58.0
+offset_right = 11.5
+offset_bottom = 80.0
+grow_horizontal = 2
+tooltip_text = "Tilt Up (U key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("37_jsqdi")
+texture_hover = ExtResource("38_76hdk")
+
+[node name="CameraLeftButton" type="TextureButton" parent="MainFrame/LevelPanel/EditPanel" unique_id=1930665248]
+layout_mode = 1
+offset_left = 9.0
+offset_top = 89.0
+offset_right = 29.0
+offset_bottom = 121.0
+tooltip_text = "Pan Left (< key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("39_vhsvj")
+texture_hover = ExtResource("40_rtotw")
+
+[node name="CameraRightButton" type="TextureButton" parent="MainFrame/LevelPanel/EditPanel" unique_id=1366713419]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -29.0
+offset_top = 89.0
+offset_right = -9.0
+offset_bottom = 121.0
+grow_horizontal = 0
+tooltip_text = "Pan Right (> key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("41_mwddf")
+texture_hover = ExtResource("42_il8hl")
+
+[node name="EditRadioMenu" type="Panel" parent="MainFrame/LevelPanel/EditPanel" unique_id=222810618]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.92100006
+anchor_right = 1.0
+anchor_bottom = 0.92100006
+offset_top = -95.98401
+offset_bottom = 0.015991211
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_7agsn")
+script = ExtResource("49_aawkr")
+
+[node name="RadioOptions" type="VBoxContainer" parent="MainFrame/LevelPanel/EditPanel/EditRadioMenu" unique_id=423375777]
+propagate_maximum_size = false
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 0.40000153
+offset_bottom = 0.40000153
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/separation = 0
+
+[node name="MenuItem" type="Button" parent="MainFrame/LevelPanel/EditPanel/EditRadioMenu/RadioOptions" unique_id=1917014048]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Model"
+alignment = 0
+script = ExtResource("52_iisww")
+
+[node name="MenuItem2" type="Button" parent="MainFrame/LevelPanel/EditPanel/EditRadioMenu/RadioOptions" unique_id=1864628526]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Surface"
+alignment = 0
+script = ExtResource("52_iisww")
+ItemID = 1
+
+[node name="MenuItem3" type="Button" parent="MainFrame/LevelPanel/EditPanel/EditRadioMenu/RadioOptions" unique_id=1085644579]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Color"
+alignment = 0
+script = ExtResource("52_iisww")
+ItemID = 2
+
+[node name="MenuItem4" type="Button" parent="MainFrame/LevelPanel/EditPanel/EditRadioMenu/RadioOptions" unique_id=753151518]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Hopper"
+alignment = 0
+script = ExtResource("52_iisww")
+ItemID = 3
+
+[node name="PlayPanel" type="ColorRect" parent="MainFrame/LevelPanel" unique_id=439306419]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -56.0
+offset_top = 152.0
+offset_right = 56.0
+offset_bottom = 408.0
+grow_horizontal = 2
+color = Color(1, 1, 1, 0)
+
+[node name="Block" type="TextureButton" parent="MainFrame/LevelPanel/PlayPanel" unique_id=639593073]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -16.0
+offset_top = -56.0
+offset_right = 13.0
+offset_bottom = -27.0
+grow_horizontal = 2
+tooltip_text = "Selection Indicator"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("73_vrtrq")
+texture_disabled = ExtResource("74_jqaru")
+
+[node name="ZoomInButton" type="TextureButton" parent="MainFrame/LevelPanel/PlayPanel" unique_id=1975930592]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 64.0
+offset_right = 33.0
+offset_bottom = 81.0
+tooltip_text = "Zoom In (I key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("27_cwmvy")
+texture_pressed = ExtResource("28_jjqsx")
+texture_hover = ExtResource("29_gcidu")
+
+[node name="ZoomOutButton" type="TextureButton" parent="MainFrame/LevelPanel/PlayPanel" unique_id=1986081926]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -64.0
+offset_top = 64.0
+offset_right = -47.0
+offset_bottom = 81.0
+grow_horizontal = 0
+tooltip_text = "Zoom Out (O key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("30_aa5ry")
+texture_pressed = ExtResource("31_04u7v")
+texture_hover = ExtResource("32_6wdt6")
+
+[node name="CameraDownButton" type="TextureButton" parent="MainFrame/LevelPanel/PlayPanel" unique_id=964944227]
+layout_mode = 1
+offset_left = 8.0
+offset_top = 88.0
+offset_right = 34.0
+offset_bottom = 123.0
+tooltip_text = "Go Down (D key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("49_n4hr1")
+texture_pressed = ExtResource("50_7hqrv")
+texture_hover = ExtResource("51_8e6pj")
+
+[node name="CameraStandButton" type="TextureButton" parent="MainFrame/LevelPanel/PlayPanel" unique_id=403741109]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -16.0
+offset_top = 88.0
+offset_right = 10.0
+offset_bottom = 123.0
+grow_horizontal = 2
+tooltip_text = "Stand"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("52_7ty26")
+texture_pressed = ExtResource("53_6cnjn")
+texture_hover = ExtResource("54_0wrpc")
+
+[node name="CameraUpButton" type="TextureButton" parent="MainFrame/LevelPanel/PlayPanel" unique_id=1453525827]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_top = 64.0
+offset_right = -14.0
+offset_bottom = 126.0
+grow_horizontal = 0
+tooltip_text = "Go Up (U key)"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("55_l2ge4")
+texture_pressed = ExtResource("56_d5adx")
+texture_hover = ExtResource("57_8ftax")
+
+[node name="PlayMenu" type="Panel" parent="MainFrame/LevelPanel/PlayPanel" unique_id=646192506]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -72.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_85g4r")
+
+[node name="MenuGroup" type="VBoxContainer" parent="MainFrame/LevelPanel/PlayPanel/PlayMenu" unique_id=1469448649]
+propagate_maximum_size = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/separation = 0
+
+[node name="MenuItem" type="Button" parent="MainFrame/LevelPanel/PlayPanel/PlayMenu/MenuGroup" unique_id=1412628083]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Home"
+alignment = 0
+
+[node name="MenuItem2" type="Button" parent="MainFrame/LevelPanel/PlayPanel/PlayMenu/MenuGroup" unique_id=977696222]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Comment"
+alignment = 0
+
+[node name="MenuItem3" type="Button" parent="MainFrame/LevelPanel/PlayPanel/PlayMenu/MenuGroup" unique_id=1983149795]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Report a bug"
+alignment = 0
+
+[node name="RunButton" type="TextureButton" parent="MainFrame/LevelPanel" unique_id=969006260]
+layout_mode = 0
+offset_left = 8.0
+offset_right = 50.0
+offset_bottom = 42.0
+tooltip_text = "Run"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("58_bw6b6")
+texture_pressed = ExtResource("59_o5hat")
+texture_hover = ExtResource("60_ujhwj")
+texture_disabled = ExtResource("61_7t5oo")
+
+[node name="PauseButton" type="TextureButton" parent="MainFrame/LevelPanel" unique_id=1200537803]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -56.0
+offset_right = -14.0
+offset_bottom = 42.0
+grow_horizontal = 0
+tooltip_text = "Pause"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("62_idfef")
+texture_pressed = ExtResource("63_74lqv")
+texture_hover = ExtResource("64_76jtl")
+texture_disabled = ExtResource("65_1u0en")
+
+[node name="ResetButton" type="TextureButton" parent="MainFrame/LevelPanel" unique_id=529703880]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -40.0
+offset_top = 48.0
+offset_right = 40.0
+offset_bottom = 69.0
+grow_horizontal = 2
+tooltip_text = "Reset"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("66_bii4f")
+texture_pressed = ExtResource("67_et3vs")
+texture_hover = ExtResource("68_hiljg")
+texture_disabled = ExtResource("69_yuaf8")
+
+[node name="MoveUpSelectionButton" type="TextureButton" parent="MainFrame/LevelPanel" unique_id=726510149]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -8.0
+offset_top = 72.0
+offset_right = 9.0
+offset_bottom = 89.0
+grow_horizontal = 2
+tooltip_text = "Move Up"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("70_k5uq8")
+texture_hover = ExtResource("71_2q8xw")
+texture_disabled = ExtResource("72_rl7up")
+
+[node name="MoveDownSelectionButton" type="TextureButton" parent="MainFrame/LevelPanel" unique_id=1040155355]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -8.0
+offset_top = 128.0
+offset_right = 9.0
+offset_bottom = 145.0
+grow_horizontal = 2
+tooltip_text = "Move Down"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("75_pme4u")
+texture_hover = ExtResource("76_u1gqr")
+texture_disabled = ExtResource("77_e4ttt")
+
+[node name="RotateSelectionButton" type="TextureButton" parent="MainFrame/LevelPanel" unique_id=324726073]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 96.0
+offset_right = 43.0
+offset_bottom = 123.0
+tooltip_text = "Rotate"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("78_8y8fo")
+texture_hover = ExtResource("79_s64tu")
+texture_disabled = ExtResource("80_00qmu")
+
+[node name="TiltSelectionButton" type="TextureButton" parent="MainFrame/LevelPanel" unique_id=264061839]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_top = 96.0
+offset_right = -13.0
+offset_bottom = 123.0
+grow_horizontal = 0
+tooltip_text = "Tilt"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("81_3l1fx")
+texture_hover = ExtResource("82_gn1ug")
+texture_disabled = ExtResource("83_y0y7w")
+
+[node name="ShowCardButton" type="TextureButton" parent="MainFrame/LevelPanel" unique_id=977567539]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 152.0
+offset_right = 50.0
+offset_bottom = 194.0
+tooltip_text = "Info"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("45_78026")
+texture_pressed = ExtResource("46_da2b0")
+texture_hover = ExtResource("47_0wvn4")
+texture_disabled = ExtResource("48_fxpp4")
+
+[node name="DeleteSelectionButton" type="TextureButton" parent="MainFrame/LevelPanel" unique_id=1752418222]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -56.0
+offset_top = 152.0
+offset_right = -16.0
+offset_bottom = 198.0
+grow_horizontal = 0
+tooltip_text = "Delete"
+theme = ExtResource("3_jsnwm")
+texture_normal = ExtResource("84_vycp7")
+texture_pressed = ExtResource("85_f56f2")
+texture_hover = ExtResource("86_uc37k")
+texture_disabled = ExtResource("87_ffj3l")
+
+[node name="NavMenu" type="Panel" parent="MainFrame" unique_id=1957881652]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -122.0
+offset_top = 38.0
+offset_right = -10.0
+offset_bottom = 278.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_85g4r")
+
+[node name="MenuGroup" type="VBoxContainer" parent="MainFrame/NavMenu" unique_id=303563780]
+propagate_maximum_size = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/separation = 0
+
+[node name="MenuItem" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=2082880237]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Home"
+alignment = 0
+
+[node name="MenuItem2" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=1546857942]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Build!"
+alignment = 0
+
+[node name="MenuItem3" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=2009978299]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Games"
+alignment = 0
+
+[node name="MenuItem4" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=963801431]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Models"
+alignment = 0
+
+[node name="MenuItem5" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=700361388]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "People"
+alignment = 0
+
+[node name="MenuItem6" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=1706825315]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "My Games"
+alignment = 0
+
+[node name="MenuItem7" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=1729026831]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "My Models"
+alignment = 0
+
+[node name="MenuItem8" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=1162274432]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "My Profile"
+alignment = 0
+
+[node name="MenuItem9" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=928294300]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Forum"
+alignment = 0
+
+[node name="MenuItem10" type="Button" parent="MainFrame/NavMenu/MenuGroup" unique_id=112065617]
+custom_minimum_size = Vector2(0, 24)
+custom_maximum_size = Vector2(-1, 24)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4dffv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_yqnrq")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_ktwlh")
+text = "Sign In"
+alignment = 0
+
+[node name="Modal" type="NinePatchRect" parent="." unique_id=324529388]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -162.5
+offset_top = -300.0
+offset_right = 162.5
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+texture = ExtResource("2_5u8cx")
+region_rect = Rect2(0, 0, 20, 20)
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+script = ExtResource("90_d7omm")
+drop_to_origin = false
+
+[node name="ModalTitle" type="Label" parent="Modal" unique_id=1356030676]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = -30.0
+offset_bottom = 27.25
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("88_jnjvk")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2q8he")
+text = "PropertyGrid"
+
+[node name="CloseButton" type="TextureButton" parent="Modal" unique_id=998130178]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -27.5
+offset_top = 6.0
+offset_right = -6.5
+offset_bottom = 27.0
+grow_horizontal = 0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("89_k6cgs")
+texture_hover = ExtResource("90_j5seg")
+
+[node name="ToolButton" type="Button" parent="Modal" unique_id=1148295874]
+custom_minimum_size = Vector2(80, 20)
+custom_maximum_size = Vector2(80, 20)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -155.0
+offset_top = 6.0
+offset_right = -29.0
+offset_bottom = 27.0
+grow_horizontal = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_voq3s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_e4q7d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_6tnsw")
+text = "Apply"
+
+[node name="ModalContent" type="ScrollContainer" parent="Modal" unique_id=701080181]
+self_modulate = Color(0.6901961, 0.76862746, 0.87058824, 1)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = 29.0
+offset_right = -6.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_jsnwm")
+theme_override_styles/panel = SubResource("StyleBoxTexture_6tnsw")
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="Properties" type="VBoxContainer" parent="Modal/ModalContent" unique_id=1665516788]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="CategoryDivider" type="Label" parent="Modal/ModalContent/Properties" unique_id=1664813127]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2q8he")
+text = "Main"
+
+[node name="Property1" type="ColorRect" parent="Modal/ModalContent/Properties" unique_id=14656243]
+custom_minimum_size = Vector2(-1, 18)
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 2
+size_flags_horizontal = 19
+
+[node name="Icon" type="TextureRect" parent="Modal/ModalContent/Properties/Property1" unique_id=1518002410]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 17.0
+offset_bottom = 17.0
+texture = ExtResource("91_1vdn6")
+stretch_mode = 2
+
+[node name="PropertyName" type="Label" parent="Modal/ModalContent/Properties/Property1" unique_id=1005121644]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2q8he")
+text = "Name"
+
+[node name="Value" type="LineEdit" parent="Modal/ModalContent/Properties/Property1" unique_id=258456227]
+custom_minimum_size = Vector2(0, 18)
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -110.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 0.5019608)
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_q7lug")
+theme_override_styles/read_only = SubResource("StyleBoxTexture_q7lug")
+theme_override_styles/focus = SubResource("StyleBoxTexture_q7lug")
+placeholder_text = "Value..."
+
+[node name="Property2" type="ColorRect" parent="Modal/ModalContent/Properties" unique_id=1860786325]
+custom_minimum_size = Vector2(-1, 18)
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 2
+size_flags_horizontal = 19
+
+[node name="Icon" type="TextureRect" parent="Modal/ModalContent/Properties/Property2" unique_id=1026749434]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 17.0
+offset_bottom = 17.0
+texture = ExtResource("91_1vdn6")
+stretch_mode = 2
+
+[node name="PropertyName" type="Label" parent="Modal/ModalContent/Properties/Property2" unique_id=532259045]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2q8he")
+text = "Name"
+
+[node name="Value" type="LineEdit" parent="Modal/ModalContent/Properties/Property2" unique_id=1142920768]
+custom_minimum_size = Vector2(0, 18)
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -110.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 0.5019608)
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_q7lug")
+theme_override_styles/read_only = SubResource("StyleBoxTexture_q7lug")
+theme_override_styles/focus = SubResource("StyleBoxTexture_q7lug")
+placeholder_text = "Value..."
+
+[node name="Property3" type="ColorRect" parent="Modal/ModalContent/Properties" unique_id=1869074747]
+custom_minimum_size = Vector2(-1, 18)
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 2
+size_flags_horizontal = 19
+
+[node name="Icon" type="TextureRect" parent="Modal/ModalContent/Properties/Property3" unique_id=1550008431]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 17.0
+offset_bottom = 17.0
+texture = ExtResource("91_1vdn6")
+stretch_mode = 2
+
+[node name="PropertyName" type="Label" parent="Modal/ModalContent/Properties/Property3" unique_id=559950122]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2q8he")
+text = "Name"
+
+[node name="Value" type="LineEdit" parent="Modal/ModalContent/Properties/Property3" unique_id=854523570]
+custom_minimum_size = Vector2(0, 18)
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -110.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 0.5019608)
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_q7lug")
+theme_override_styles/read_only = SubResource("StyleBoxTexture_q7lug")
+theme_override_styles/focus = SubResource("StyleBoxTexture_q7lug")
+placeholder_text = "Value..."
+
+[node name="Property4" type="ColorRect" parent="Modal/ModalContent/Properties" unique_id=1904858150]
+custom_minimum_size = Vector2(-1, 18)
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 2
+size_flags_horizontal = 19
+
+[node name="Icon" type="TextureRect" parent="Modal/ModalContent/Properties/Property4" unique_id=1046067975]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 17.0
+offset_bottom = 17.0
+texture = ExtResource("91_1vdn6")
+stretch_mode = 2
+
+[node name="PropertyName" type="Label" parent="Modal/ModalContent/Properties/Property4" unique_id=834963222]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2q8he")
+text = "Name"
+
+[node name="Value" type="LineEdit" parent="Modal/ModalContent/Properties/Property4" unique_id=831024670]
+custom_minimum_size = Vector2(0, 18)
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -110.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 0.5019608)
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxTexture_q7lug")
+theme_override_styles/read_only = SubResource("StyleBoxTexture_q7lug")
+theme_override_styles/focus = SubResource("StyleBoxTexture_q7lug")
+placeholder_text = "Value..."
+
+[node name="CategoryDivider2" type="Label" parent="Modal/ModalContent/Properties" unique_id=1009640019]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("22_n8xyh")
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("StyleBoxEmpty_2q8he")
+text = "Item"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1778224642]
+visible = false
+modulate = Color(1, 1, 1, 0.25882354)
+layout_mode = 0
+offset_left = 31.0
+offset_top = 682.0
+offset_right = 725.0
+offset_bottom = 737.0
+texture = ExtResource("100_7v156")
+stretch_mode = 2
